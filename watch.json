@@ -1,0 +1,371 @@
+{
+ "watch": [
+  {
+   "id": "apple-pencil-pro",
+   "added": "2026-12-22T05:32:01.000Z",
+   "cat": "전자제품",
+   "code": "MX2D3KH/A",
+   "list": 195000,
+   "q": "애플펜슬 프로",
+   "spec": ""
+  },
+  {
+   "id": "shin-ramyun-40",
+   "added": "2026-12-22T05:32:02.000Z",
+   "cat": "식품",
+   "code": "",
+   "list": 0,
+   "q": "신라면 120g 40개",
+   "spec": ""
+  },
+  {
+   "id": "roundlab-dokdo-toner-200",
+   "added": "2026-12-22T05:32:03.000Z",
+   "cat": "화장품",
+   "code": "",
+   "list": 0,
+   "q": "라운드랩 1025 독도 토너 200ml",
+   "spec": ""
+  },
+  {
+   "id": "downy-aroma-floral-8500",
+   "added": "2026-12-22T05:32:04.000Z",
+   "cat": "생활용품",
+   "code": "",
+   "list": 0,
+   "q": "다우니 아로마 플로럴 8.5L",
+   "spec": ""
+  },
+  {
+   "id": "sidiz-t50-air",
+   "added": "2026-12-22T05:32:05.000Z",
+   "cat": "가구인테리어",
+   "code": "",
+   "list": 0,
+   "q": "시디즈 T50 AIR",
+   "spec": ""
+  },
+  {
+   "id": "royal-canin-indoor-4kg",
+   "added": "2026-12-22T05:32:06.000Z",
+   "cat": "반려동물",
+   "code": "",
+   "list": 0,
+   "q": "로얄캐닌 캣 인도어 4kg",
+   "spec": ""
+  }
+ ],
+ "prices": {
+  "apple-pencil-pro": {
+   "at": "2026-12-22T11:49:58Z",
+   "hist": [
+    {
+     "p": 167750,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T05:33:23.000Z"
+    },
+    {
+     "p": 167750,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T11:49:58Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 167750,
+     "shipping": null,
+     "store": "다나와 최저가",
+     "url": "https://plan.danawa.com/info/?nPlanSeq=8174",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "abroad",
+     "price": 150500,
+     "shipping": null,
+     "store": "다나와 해외구매 최저가",
+     "url": "https://plan.danawa.com/info/?nPlanSeq=8174",
+     "via": "다나와"
+    }
+   ]
+  },
+  "downy-aroma-floral-8500": {
+   "at": "2026-12-22T11:49:58Z",
+   "hist": [
+    {
+     "p": 30480,
+     "s": "쿠팡",
+     "t": "2026-12-22T05:33:23.000Z"
+    },
+    {
+     "p": 29130,
+     "s": "다나와 최저가 (무료배송)",
+     "t": "2026-12-22T11:49:58Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 29130,
+     "shipping": 0,
+     "store": "다나와 최저가 (무료배송)",
+     "total": {
+      "amount": 8.5,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2692288",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 28820,
+     "shipping": 3000,
+     "store": "다나와 최저가",
+     "total": {
+      "amount": 8.5,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2692288",
+     "via": "다나와"
+    }
+   ]
+  },
+  "roundlab-dokdo-toner-200": {
+   "at": "2026-12-22T11:49:58Z",
+   "hist": [
+    {
+     "p": 12920,
+     "s": "G마켓",
+     "t": "2026-12-22T05:33:23.000Z"
+    },
+    {
+     "p": 12920,
+     "s": "G마켓",
+     "t": "2026-12-22T11:49:58Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 12920,
+     "shipping": 0,
+     "store": "G마켓",
+     "total": {
+      "amount": 200,
+      "unit": "ml"
+     },
+     "url": "https://item.gmarket.co.kr/Item?goodsCode=1812776408",
+     "via": ""
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 13500,
+     "shipping": 3000,
+     "store": "컬리",
+     "total": {
+      "amount": 200,
+      "unit": "ml"
+     },
+     "url": "https://www.kurly.com/goods/1001188197",
+     "via": ""
+    }
+   ]
+  },
+  "royal-canin-indoor-4kg": {
+   "at": "2026-12-22T11:49:58Z",
+   "hist": [
+    {
+     "p": 50320,
+     "s": "11번가",
+     "t": "2026-12-22T05:33:23.000Z"
+    },
+    {
+     "p": 39000,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T11:49:58Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 39000,
+     "shipping": null,
+     "store": "다나와 최저가",
+     "total": {
+      "amount": 4,
+      "unit": "kg"
+     },
+     "url": "https://m.danawa.com/product/product.html?code=1802668",
+     "via": "다나와"
+    }
+   ]
+  },
+  "shin-ramyun-40": {
+   "at": "2026-12-22T11:49:58Z",
+   "hist": [
+    {
+     "p": 27760,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T05:33:23.000Z"
+    },
+    {
+     "p": 30210,
+     "s": "옥션",
+     "t": "2026-12-22T11:49:58Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "2026-11-30",
+     "count": 40,
+     "discounts": [],
+     "kind": "new",
+     "price": 30210,
+     "shipping": 0,
+     "store": "옥션",
+     "total": {
+      "amount": 4800,
+      "unit": "g"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=637342",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-11-30",
+     "count": 40,
+     "discounts": [],
+     "kind": "new",
+     "price": 27540,
+     "shipping": 3000,
+     "store": "옥션",
+     "total": {
+      "amount": 4800,
+      "unit": "g"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=637342",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-11-30",
+     "count": 40,
+     "discounts": [],
+     "kind": "new",
+     "price": 27540,
+     "shipping": 3000,
+     "store": "G마켓",
+     "total": {
+      "amount": 4800,
+      "unit": "g"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=637342",
+     "via": "다나와"
+    }
+   ]
+  },
+  "sidiz-t50-air": {
+   "at": "2026-12-22T11:49:58Z",
+   "hist": [
+    {
+     "p": 421400,
+     "s": "할인정품스토어",
+     "t": "2026-12-22T05:33:23.000Z"
+    },
+    {
+     "p": 421400,
+     "s": "할인정품스토어",
+     "t": "2026-12-22T11:49:58Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "2026-10-31",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 421400,
+     "shipping": 0,
+     "store": "할인정품스토어",
+     "url": "https://prod.danawa.com/info/?pcode=4423224",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-10-31",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 417600,
+     "shipping": 30000,
+     "store": "다나와 최저가",
+     "url": "https://prod.danawa.com/info/?pcode=4423224",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-10-31",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 446400,
+     "shipping": null,
+     "store": "G마켓",
+     "url": "https://prod.danawa.com/info/?pcode=4423224",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-10-31",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 565000,
+     "shipping": 0,
+     "store": "HI마트",
+     "url": "https://prod.danawa.com/info/?pcode=4423224",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-10-31",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 568660,
+     "shipping": 0,
+     "store": "정품판매샵",
+     "url": "https://prod.danawa.com/info/?pcode=4423224",
+     "via": "다나와"
+    }
+   ]
+  }
+ },
+ "job": {
+  "at": "2026-12-22T11:49:58Z",
+  "miss": 0,
+  "ok": 6,
+  "when": "매일 오전 11:50, 오후 8:50쯤"
+ }
+}
