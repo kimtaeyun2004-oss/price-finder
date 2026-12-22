@@ -74,12 +74,24 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding-
 .rel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px}.rel h4{margin:0;font-size:14px;font-weight:600;color:var(--dim);padding-bottom:8px;border-bottom:1px solid var(--line)}
 .rel .sim{margin:0;padding:0}.sim li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.sim b{font-weight:600;line-height:1.4}.sim p{font-size:13px;color:var(--dim)}.sim p a{text-decoration:underline;text-underline-offset:3px}.sim div:last-child{text-align:right}.sim strong{display:block;font-weight:600;white-space:nowrap}.sim button{padding:0;min-height:44px;color:var(--b);font-weight:600;white-space:nowrap}
 @media(max-width:760px){.rel{grid-template-columns:minmax(0,1fr)}}
+.tabs{border-bottom:1px solid var(--line)}.tabs .in{display:flex;gap:24px}.tabs button{padding-inline:0;min-height:48px;font-weight:600;color:var(--dim);border-bottom:2px solid transparent}.tabs button[aria-pressed=true]{color:var(--b);border-color:var(--b)}
+#mw{display:block}#mw h2{font-size:clamp(23px,3vw,29px);font-weight:700;letter-spacing:-.035em;line-height:1.3}#mw>p{margin-top:4px;max-width:80ch}.warn{color:var(--red);font-weight:600}
+.wa{display:flex;gap:8px;max-width:640px;margin:18px 0 26px}.wa input{flex:1;height:46px;padding:0 14px;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--edge);border-radius:8px}.wa input::placeholder{color:var(--dim)}.wa button{min-height:46px;padding:0 20px;border-radius:8px;background:var(--b);color:var(--on);font-weight:600;white-space:nowrap}
+.wl{border-top:1px solid var(--edge)}.wl li{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 170px auto;gap:8px 28px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}.wl h3{font-size:16px;font-weight:600}.wl p{font-size:13px;color:var(--dim)}.wl a{text-decoration:underline;text-underline-offset:3px}
+.wl .now{font-size:20px;font-weight:700;letter-spacing:-.03em;line-height:1.35;color:var(--ink)}.wl .now i{font:600 13px/1 inherit;font-style:normal;font-size:13px;letter-spacing:0;color:var(--dim);margin-left:6px;white-space:nowrap}.wl .now i.dn{color:var(--red)}
+.wl svg{display:block;width:100%;height:44px;overflow:visible}.wl .ac{display:flex;gap:4px 14px;flex-wrap:wrap;justify-content:flex-end}.wl .ac button{padding-inline:0;min-height:44px;font-weight:600;color:var(--b);white-space:nowrap}.wl .ac .rm{color:var(--dim);font-weight:400}
+.wl details{grid-column:1/-1;font-size:13px;color:var(--dim)}.wl summary{cursor:pointer;min-height:28px;width:max-content}.wl table{border-collapse:collapse;margin:4px 0 6px}.wl td{padding:4px 22px 4px 0;color:var(--ink)}
+@media(max-width:860px){.wl li{grid-template-columns:minmax(0,1fr) 130px}.wl .ac{grid-column:1/-1;justify-content:flex-start}.wl li>div:first-child{grid-column:1/-1}.wa button{padding:0 16px}}
 </style></head><body>
 <header><div class="in"><h1>최저가 찾기</h1>
 <form class="find" id="f"><input id="q" maxlength="120" autocomplete="off" aria-label="상품 이름" placeholder="상품 이름 (예: 신라면 40개)"><button id="go">가격 비교</button></form>
 <div class="opt"><label><input type="checkbox" id="abroad"> 해외 직구 포함</label><label><input type="checkbox" id="used"> 중고, 리퍼 포함</label></div></div></header>
 <div id="st" role="status" hidden><div class="in"><span id="msg"></span><button id="stop" hidden>그만두기</button></div></div>
-<main class="in">
+<nav class="tabs" id="nv" aria-label="화면" hidden><div class="in"><button data-v="c">가격 비교</button><button data-v="w">지켜보는 상품 <span id="wn" class="num"></span></button></div></nav>
+<main class="in" id="mw" hidden><h2>지켜보는 상품</h2><p class="dim" id="wi"></p>
+<form class="wa" id="wf"><input id="wq" maxlength="80" autocomplete="off" aria-label="지켜볼 상품" placeholder="상품 이름과 용량, 개수 (예: 신라면 120g 40개)"><button>추가</button></form>
+<ul class="wl num" id="wl"></ul></main>
+<main class="in" id="mc">
 <aside>
 <section class="ben" aria-labelledby="bh"><h3 id="bh">계산에 넣을 혜택</h3>
 <div class="chk"><label><input type="checkbox" id="ic" checked> 쿠폰</label><label><input type="checkbox" id="ik" checked> 카드 할인</label><label><input type="checkbox" id="im" checked> 멤버십 할인</label><label><input type="checkbox" id="if"> 첫 구매, 신규 가입</label></div>
@@ -89,7 +101,7 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding-
 <div class="main">
 <section id="tt"></section>
 <section class="win" id="win"></section>
-<section><div class="hd"><h3>쇼핑몰별 결제 금액</h3><span id="cnt" class="dim"></span></div><div class="th" aria-hidden="true"><span></span><span>쇼핑몰</span><span>판매가</span><span>할인</span><span>배송비</span><span>결제 금액</span></div><ol class="of num" id="of"></ol><div class="two"><button class="more" id="more">이 모델 더 찾기</button><button class="more" id="re">처음부터 새로 찾기</button></div></section>
+<section><div class="hd"><h3>쇼핑몰별 결제 금액</h3><span id="cnt" class="dim"></span></div><div class="th" aria-hidden="true"><span></span><span>쇼핑몰</span><span>판매가</span><span>할인</span><span>배송비</span><span>결제 금액</span></div><ol class="of num" id="of"></ol><div class="two"><button class="more" id="more">이 모델 더 찾기</button><button class="more" id="wt" hidden>이 가격 지켜보기</button><button class="more" id="re">처음부터 새로 찾기</button></div></section>
 <section id="ss"><div class="hd"><h3>연관 상품</h3></div><div class="rel num" id="sim"></div><p class="dim" id="sw">연관 상품을 찾고 있습니다.</p><button class="more" id="sf" style="margin-top:0">연관 상품 찾기</button></section>
 <section id="cs"><div class="hd"><h3>순위에서 뺀 가격</h3></div><ul class="of num" id="co"></ul></section>
 <section><div class="hd"><h3>쇼핑몰에서 직접 확인</h3></div><div class="shops" id="shops"></div></section>
@@ -98,7 +110,7 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding-
 <section><h3>확인한 가격 추가</h3><p class="dim">쇼핑몰에서 본 가격과 할인을 넣으면 순위에 함께 들어갑니다.</p>
 <form class="add" id="add"><label>쇼핑몰<input id="as" maxlength="30" required></label><label>판매가, 옵션 포함(원)<input id="ap" inputmode="numeric" required></label><label>배송비(원)<input id="ah" inputmode="numeric" placeholder="0"></label><label>묶음 수량(개)<input id="an" inputmode="numeric" placeholder="1"></label><label>전체 용량<input id="az" maxlength="20" placeholder="예: 1.5L, 104매"></label><label>쿠폰 할인(원)<input id="ac" inputmode="numeric" placeholder="0"></label><label>카드 할인(원)<input id="ak" inputmode="numeric" placeholder="0"></label><label>할인 카드 이름<input id="akn" maxlength="20" placeholder="예: 하나카드"></label><button>추가</button></form></section>
 </div></main>
-<footer><div class="in"><p>가격은 웹 검색에 잡힌 시점의 값이라 지금 가격과 다를 수 있습니다. 출처 주소를 확인하지 못한 가격은 순위에서 빼고 따로 보여줍니다. 결제하기 전에 쇼핑몰에서 가격, 배송비, 판매자를 꼭 확인하세요.</p><p>쿠폰은 쇼핑몰마다 가장 큰 것 하나(함께 쓸 수 있다고 확인된 쿠폰은 합산)와 카드 하나를 적용해 계산하고, 적립금은 결제 금액에서 빼지 않습니다. 용량이나 개수가 다르면 100g, 100ml, 1매, 1개당 가격으로 순서를 정합니다. 로그인해야 보이는 개인 쿠폰과 앱 전용 할인은 찾지 못할 수 있습니다.</p><p>고른 카드와 멤버십, 최근 찾은 상품은 이 브라우저에만 저장됩니다.</p></div></footer>
+<footer><div class="in"><p>가격은 웹 검색에 잡힌 시점의 값이라 지금 가격과 다를 수 있습니다. 출처 주소를 확인하지 못한 가격은 순위에서 빼고 따로 보여줍니다. 결제하기 전에 쇼핑몰에서 가격, 배송비, 판매자를 꼭 확인하세요.</p><p>쿠폰은 쇼핑몰마다 가장 큰 것 하나(함께 쓸 수 있다고 확인된 쿠폰은 합산)와 카드 하나를 적용해 계산하고, 적립금은 결제 금액에서 빼지 않습니다. 용량이나 개수가 다르면 100g, 100ml, 1매, 1개당 가격으로 순서를 정합니다. 로그인해야 보이는 개인 쿠폰과 앱 전용 할인은 찾지 못할 수 있습니다.</p><p>고른 카드와 멤버십, 최근 찾은 상품은 이 브라우저에만 저장됩니다. 지켜보는 상품은 이 페이지의 저장소에 저장되어 다른 기기에서도 보입니다.</p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const get=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -173,6 +185,42 @@ const rank=g=>{const all=cur.offers.filter(o=>o.g===g),sure=all.some(o=>o.v&&o.k
   const ok=[],no=[];for(const o of all){o.why=why(o);(o.why||B0.k==='z'&&!o.z?no:ok).push(o)}
   const B=basis(ok),key=o=>total(o)/B.q(o),by=(a,b)=>key(a)-key(b);return{ok:ok.sort(by),no:no.sort((a,b)=>total(a)-total(b)),B,key}};
 
+// 지켜보는 상품: 목록은 watch, 예약 작업이 갱신하는 가격은 prices, 마지막 실행 기록은 jobs/auto에 둔다
+const W={db:null,list:[],price:{},job:null,ready:0,touched:0,rm:''},MAXW=20;
+const wname=()=>{const g=cur.sel,m=mdl(g),{ok}=rank(g),lo=ok[0],B=rank(g).B,a=flat(cur.q),b=flat(m.n);
+  let q=b.includes(a)?m.n:a.includes(b)?cur.q:cur.q+' '+m.n;if(lo&&B.k==='n')q=q.replace(/\s*\d+\s*개(입)?(?=\s|$)/g,'').trim()+(lo.n>1?` ${lo.n}개`:'');
+  return{q:str(q,80),spec:[m.spec,lo&&B.k==='z'&&`총 ${sizeT(lo)}`].filter(Boolean).join(', '),code:m.code||'',list:m.list||0,lo}};
+const watched=()=>{const x=wname();return W.list.find(w=>flat(w.q)===flat(x.q)&&(w.spec||'')===x.spec)};
+// 할인 조건 없이 사는 새 상품의 배송비 포함 가격
+const plain=o=>(+o.price||0)+(+o.shipping||0),news=P=>arr(P?.offers).filter(o=>(o.kind||'new')==='new'&&+o.price>0).sort((a,b)=>plain(a)-plain(b));
+const when=s=>{const d=new Date(s);return isNaN(d)?'':`${d.getMonth()+1}월 ${d.getDate()}일 ${d.getHours()<12?'오전':'오후'} ${d.getHours()%12||12}:${String(d.getMinutes()).padStart(2,'0')}`};
+const pts=P=>arr(P?.hist).map(x=>({t:Date.parse(x?.t),p:+x?.p,s:str(x?.s,30)})).filter(x=>x.t&&x.p>0).sort((a,b)=>a.t-b.t);
+function spark(H,name){
+  if(!H.length)return'';const w=170,h=44,a=H[0].t,z=H[H.length-1].t,lo=Math.min(...H.map(x=>x.p)),hi=Math.max(...H.map(x=>x.p)),X=x=>z>a?6+(x.t-a)/(z-a)*(w-12):w-6,Y=x=>hi>lo?37-(x.p-lo)/(hi-lo)*30:22,L=H[H.length-1];
+  return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(name)} 가격 기록 ${H.length}번, 최저 ${won(lo)}원, 최고 ${won(hi)}원">${H.length>1?`<polyline points="${H.map(x=>X(x).toFixed(1)+','+Y(x).toFixed(1)).join(' ')}" fill="none" stroke="var(--b)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`:''}<circle cx="${X(L)}" cy="${Y(L)}" r="4" fill="var(--b)" stroke="var(--bg)" stroke-width="2"/>${H.map(x=>`<circle cx="${X(x)}" cy="${Y(x)}" r="10" fill="transparent"><title>${when(x.t)} · ${won(x.p)}원${x.s?' · '+esc(x.s):''}</title></circle>`).join('')}</svg>`;
+}
+function drawW(){
+  $('nv').hidden=!W.db;$('mw').hidden=W.view!=='w';$('mc').hidden=W.view==='w';for(const b of document.querySelectorAll('[data-v]'))b.setAttribute('aria-pressed',String(b.dataset.v===(W.view||'c')));
+  if(!W.db)return;$('wn').textContent=W.list.length||'';
+  const J=W.job,old=J&&Date.now()-Date.parse(J.at)>30*36e5;
+  V.wi=!W.ready?'목록을 불러오고 있습니다.':`${J?.when?`${esc(str(J.when,60))} 새 가격을 찾습니다.`:'정해진 시간에 새 가격을 찾습니다.'} ${J?.at?`<span class="${old?'warn':''}">마지막 갱신 ${when(J.at)}${old?', 갱신이 멈춘 것 같습니다':''}.</span>`:'아직 자동 갱신 기록이 없습니다.'} 가격은 배송비를 더하고 쿠폰과 카드 할인은 뺀 금액입니다.`;
+  V.wl=W.list.map(w=>{const P=W.price[w.id],lo=news(P)[0],H=pts(P),now=lo?plain(lo):0,pv=H.length>1?H[H.length-2]:null,df=now&&pv?now-pv.p:0,min=H.length>2&&now&&now<=Math.min(...H.map(x=>x.p))&&H.some(x=>x.p>now),u=lo&&(/^https:\/\//.test(lo.url||'')?lo.url:shop(lo.store,w.q));
+    return`<li><div><h3>${esc(w.q)}</h3><p>${[w.cat!=='기타'&&esc(w.cat),esc(w.spec),esc(w.code)].filter(Boolean).join(' · ')}</p></div><div>${now?`<p class="now">${won(now)}원${df?`<i class="${df<0?'dn':''}">${df<0?'▼':'▲'} ${won(Math.abs(df))}원 ${df<0?'내림':'오름'}</i>`:min?'<i class="dn">기록 중 최저</i>':''}</p><p>${[u?`<a href="${esc(u)}">${esc(lo.store)}</a>`:esc(lo.store),lo.shipping===null||lo.shipping===undefined?'배송비 확인 필요':+lo.shipping?`배송비 ${won(+lo.shipping)}원 포함`:'무료배송',P.at&&when(P.at),P.miss>0&&'이번에는 새 가격을 못 찾음'].filter(Boolean).join(' · ')}</p>`:`<p>${P?.miss>0?'가격을 찾지 못했습니다. 이름에 용량이나 모델번호를 더해 보세요.':'다음 갱신 때 가격을 찾습니다.'}</p>`}</div><div>${spark(H,w.q)}</div><div class="ac"><button data-wo="${esc(w.id)}">${now?'쇼핑몰별 가격':'지금 찾기'}</button><button class="rm" data-wr="${esc(w.id)}">${W.rm===w.id?'기록까지 지우기':'빼기'}</button></div>${H.length>1?`<details data-h="${esc(w.id)}"${W.open===w.id?' open':''}><summary>가격 기록 ${H.length}번</summary><table>${H.slice(-12).reverse().map(x=>`<tr><td>${when(x.t)}</td><td>${won(x.p)}원</td><td>${esc(x.s)}</td></tr>`).join('')}</table></details>`:''}</li>`}).join('')||(W.ready?'<li class="em">아직 지켜보는 상품이 없습니다. 위에 상품 이름을 적거나, 가격 비교 결과에서 ‘이 가격 지켜보기’를 누르세요.</li>':'');
+}
+const failW=e=>say(e?.code==='quota_exceeded'?'저장 공간이 가득 찼습니다. 지켜보는 상품을 줄여 주세요.':'저장하지 못했습니다. 잠시 뒤 다시 시도해 주세요.');
+async function addW(w,P){
+  if(!W.ready)return say('목록을 불러오는 중입니다. 잠시 뒤 다시 눌러 주세요.');
+  if(W.list.some(x=>flat(x.q)===flat(w.q)&&(x.spec||'')===(w.spec||'')))return say('이미 지켜보는 상품입니다.');
+  if(W.list.length>=MAXW)return say(`지켜보는 상품은 ${MAXW}개까지입니다. 다른 상품을 빼고 추가해 주세요.`);
+  try{const d=W.db.collection('watch').doc();if(P)await W.db.doc('prices/'+d.id).set(P);await d.set({...w,added:new Date().toISOString()});say(`‘${w.q}’ 가격을 지켜봅니다.${P?'':' 다음 갱신 때 가격을 찾습니다.'}`);return 1}catch(e){failW(e)}
+}
+const view=v=>{W.view=v;W.touched=1;W.rm='';drawW();scrollTo(0,0)};
+// 비교 결과를 지켜보기 형식으로 바꾼다. 같은 구성의 확인된 새 상품만 담는다
+const packW=()=>{const x=wname(),lo=x.lo;if(!lo)return null;const same=rank(cur.sel).ok.filter(o=>o.v===2&&o.kd==='new'&&(o.n||1)===(lo.n||1)&&(o.z||0)===(lo.z||0)).slice(0,15);
+  const offers=same.map(o=>({store:o.s,price:o.p+(o.o?.a||0),shipping:o.h,kind:'new',count:o.n||1,...(o.z?{total:{amount:o.z,unit:o.zu}}:{}),via:o.via||'',url:o.m?'':o.u||'',discounts:(o.d||[]).map(d=>({type:d.k,name:d.n,amount:d.a||0,rate:d.r||0,max:d.max||0,min:d.min||0,stack:!!d.st,freeShipping:!!d.free,when:d.w||''}))}));
+  if(!offers.length)return null;const at=new Date(cur.ts||Date.now()).toISOString(),b=news({offers})[0];return{at,offers,hist:[{t:at,p:plain(b),s:b.store}],miss:0}};
+const openW=id=>{const w=W.list.find(x=>x.id===id),P=W.price[id];if(!w||ctl)return;view('c');if(!news(P).length)return go(w.q);
+  const c={q:w.q,cat:w.cat,at:new Date(P.at).toLocaleDateString('sv-SE'),models:[{n:w.q,code:w.code||'',spec:w.spec||'',list:+w.list||0}],sel:0,offers:[],sim:[],note:''};absorb(c,{offers:arr(P.offers).map(o=>({...o,m:0}))},[],2);cur=c;$('q').value=w.q;save();draw();say(`${when(P.at)}에 자동으로 갱신한 가격입니다.`)};
 // 연관 상품에서 지금 보는 상품과 같은 것은 뺀다
 const flat=s=>String(s||'').replace(/[\s()\-]/g,'').toLowerCase();
 const relOf=c=>{const own=new Set([c.q,...c.models.flatMap(m=>[m.n,c.q+m.n])].map(flat));return c.sim.filter(x=>!own.has(flat(x.n)))};
@@ -195,7 +243,7 @@ function draw(){
   V.chips=[...CARDS,...MEMS].map(x=>`<button data-o="${x}" aria-pressed="${mine.own.includes(x)}">${nm(x)}</button>`).join('');
   $('cnt').textContent=ok.length?`${ok.length}곳${multi?`, ${B.lb}가격 기준`:''}`:'';
   V.of=ok.map((o,i)=>row(o,i,1)).join('')||'<li class="em">아직 비교할 가격이 없습니다.</li>';
-  $('abroad').checked=!!mine.a;$('used').checked=!!mine.u;$('more').hidden=!!cur.demo||!caps?.webSearch;$('more').disabled=$('re').disabled=!!ctl;$('re').hidden=$('more').hidden;$('pb').disabled=!!ctl;$('cs').hidden=!no.length;V.co=no.map((o,i)=>row(o,i,0)).join('');
+  $('abroad').checked=!!mine.a;$('used').checked=!!mine.u;$('more').hidden=!!cur.demo||!caps?.webSearch;$('more').disabled=$('re').disabled=!!ctl;$('re').hidden=$('more').hidden;$('wt').hidden=!W.db||!!cur.demo||!!ctl;{const w=watched();$('wt').disabled=!!w;$('wt').textContent=w?'지켜보는 중':'이 가격 지켜보기'}$('pb').disabled=!!ctl;$('cs').hidden=!no.length;V.co=no.map((o,i)=>row(o,i,0)).join('');
   V.shops=SHOPS.filter(([n])=>!CATS[cur.cat]||COMMON.includes(n)||CATS[cur.cat][2].includes(n)).map(([n,u])=>`<a href="${esc(u+encodeURIComponent(mname(g)))}">${n}</a>`).join('');
   const R=relOf(cur),wait=seek===cur,can=!R.length&&!wait&&!cur.demo&&!!caps?.webSearch;$('ss').hidden=!R.length&&!wait&&!can;$('sw').hidden=!wait||!!R.length;$('sf').hidden=!can;$('sf').disabled=!!ctl;
   V.sim=[['alt','비슷한 상품'],['with','함께 쓰는 상품']].map(([k,t])=>{const L=R.filter(x=>(x.k||'alt')===k);return L.length?`<div><h4>${t}</h4><ul class="sim">${L.map(x=>{const u=x.s&&(x.v===2&&/^https:\/\//.test(x.u||'')?x.u:shop(x.s,x.n));return`<li><div><b>${esc(x.n)}</b><p>${[esc(x.w),x.s&&(u?`<a href="${esc(u)}">${esc(x.s)}</a>`:esc(x.s))].filter(Boolean).join(' · ')}</p></div><div>${x.p?`<strong>${won(x.p)}원</strong>`:''}<button data-s="${cur.sim.indexOf(x)}" aria-label="${esc(x.n)} 가격 비교"${ctl?' disabled':''}>가격 비교</button></div></li>`}).join('')}</ul></div>`:''}).join('');
@@ -225,7 +273,7 @@ function absorb(c,j,sources,pasted,tmp){
     const p=typeof o?.price==='number'?Math.round(o.price):num(o?.price??''),s=str(o?.store,30),g=o?.m===undefined&&c.models.length<2?0:Math.round(+o?.m);if(!(p>0)||!s||!c.models[g])continue;
     const h=o.shipping===null||o.shipping===undefined||o.shipping===''?null:num(o.shipping),n=Math.max(1,Math.round(+o.count)||1),kd=['abroad','used'].includes(o.kind)?o.kind:'new',v=ver(o.url),zz=size(o.total?.amount,o.total?.unit),op=num(o.option?.add??0);
     const d=arr(o.discounts).filter(x=>v===2&&!x?.url||pasted||ver(x?.url)).map(x=>({k:x?.type,n:str(x?.name||KN[x?.type],40),a:num(x?.amount??0),r:Math.min(90,Math.max(0,parseFloat(x?.rate)||0)),max:num(x?.max??0),min:num(x?.min??0),st:x?.stack===true?1:0,free:x?.freeShipping===true?1:0,w:str(x?.when,80)})).filter(x=>KN[x.k]&&(x.free||x.r||(x.a>0&&x.a<p*.9))).slice(0,8);
-    const N={g,s,p,h,t:str(o.title,140),u:str(o.url,600),c:'',kd,n,...zz,v,via:str(pasted?'붙여넣은 화면':o.via,20),as:str(o.asof,20),d,o:op?{n:str(o.option.name,40),a:op}:null,hw:str(o.shippingNote,60),pt:str(o.points,30)};
+    const N={g,s,p,h,t:str(o.title,140),u:str(o.url,600),c:'',kd,n,...zz,v,via:str(pasted===1?'붙여넣은 화면':o.via,20),as:str(o.asof,20),d,o:op?{n:str(o.option.name,40),a:op}:null,hw:str(o.shippingNote,60),pt:str(o.points,30)};
     const same=c.offers.find(x=>!x.m&&(tmp||!x.tmp)&&x.g===g&&x.s.replace(/\s/g,'').toLowerCase()===s.replace(/\s/g,'').toLowerCase()&&x.p===p&&x.kd===kd&&(x.n||1)===n&&(!x.z||!zz.z||x.z===zz.z)&&(x.o?.a||0)===op);
     if(same){if(tmp)continue;if(N.v>same.v||(N.v===same.v&&N.d.length>same.d.length))Object.assign(same,{u:N.v>=same.v?N.u:same.u,v:Math.max(same.v,N.v),d:N.d.length>same.d.length?N.d:same.d});if(same.h===null)same.h=h;if(!same.z)Object.assign(same,zz);continue}
     if(tmp)N.tmp=tmp;c.offers.push(N);add++;
@@ -327,7 +375,7 @@ const find=q=>busy(async set=>{
   return n?`가격 ${n}건을 찾았습니다.${c.models.length>1?` 모델이 ${c.models.length}개 있으니 원하는 모델을 고르세요.`:''}${stop?' '+stop:done<2?' 일부 쇼핑몰은 찾지 못했습니다.':''}`:stop||'검색에서 가격을 찾지 못했습니다. 쇼핑몰을 열어 화면을 붙여넣으면 가격을 읽어 드립니다.';
 });
 // 전에 찾은 상품은 저장한 결과를 바로 보여준다. 검색창에서는 3시간 안의 결과만 쓰고, 보고 있는 상품을 다시 찾으면 새로 검색한다
-const go=(q,old)=>{if(ctl)return;$('q').value=q;scrollTo(0,0);const x=hist.find(x=>flat(x.q)===flat(q)),m=x&&Math.round((Date.now()-x.ts)/6e4);
+const go=(q,old)=>{if(ctl)return;if(W.view==='w')view('c');W.touched=1;$('q').value=q;scrollTo(0,0);const x=hist.find(x=>flat(x.q)===flat(q)),m=x&&Math.round((Date.now()-x.ts)/6e4);
   if(!x||!old&&(m>=180||flat(cur.q)===flat(q)))return find(q);
   cur=x;save();draw();say(`${m<1?'방금':m<60?m+'분 전에':m<1440?Math.floor(m/60)+'시간 전에':date(x.at)+'에'} 찾은 결과입니다. 지금 가격이 궁금하면 '처음부터 새로 찾기'를 누르세요.`)};
 const more=()=>busy(async set=>{const s=await S,c=cur,g=c.sel,n=c.offers.length;if(!s)return'이 화면에서는 자동 검색을 쓸 수 없습니다.';
@@ -362,6 +410,18 @@ $('of').onclick=e=>{const b=e.target.closest('[data-x]');if(b){cur.offers=cur.of
 $('rec').onclick=e=>{const d=e.target.closest('[data-d]'),r=e.target.closest('[data-r]');if(d){const[x]=rec.splice(+d.dataset.d,1);hist=hist.filter(y=>y.q!==x.q);if(cur.q===x.q)delete cur.ts;put('pf.hist',hist);save();draw()}else if(r&&!ctl){go(rec[r.dataset.r].q,1)}};
 $('tt').onclick=e=>{const b=e.target.closest('[data-g]');if(b){cur.sel=+b.dataset.g;cur.pin=1;save();draw();document.querySelector(`[data-g="${cur.sel}"]`)?.focus()}};
 $('sim').onclick=e=>{const b=e.target.closest('[data-s]');if(b&&!ctl){go(cur.sim[b.dataset.s].n)}};
+(async()=>{try{W.db=await window.claude?.use('db')}catch{}if(!W.db)return;drawW();draw();
+  const late=setTimeout(()=>{if(!W.ready)V.wi='목록에 아직 연결하지 못했습니다. 연결되면 자동으로 나옵니다.'},1e4),bad=()=>{clearTimeout(late);W.ready=0;V.wi='<span class="warn">목록에 연결하지 못했습니다. 화면을 새로고침해 주세요.</span>'};
+  W.db.collection('watch').onSnapshot(s=>{W.list=s.docs.map(d=>({id:d.id,...d.data()})).filter(w=>str(w.q,80)).sort((a,b)=>String(a.added).localeCompare(String(b.added)));if(!s.metadata.fromCache){W.ready=1;clearTimeout(late)}
+    if(!W.touched&&cur.demo&&W.list.length&&!ctl){W.view='w'}drawW();if(!ctl)draw()},bad);
+  W.db.collection('prices').onSnapshot(s=>{W.price=Object.fromEntries(s.docs.map(d=>[d.id,d.data()]));drawW()},bad);
+  W.db.doc('jobs/auto').onSnapshot(s=>{W.job=s.exists?s.data():null;drawW()},()=>{});})();
+$('nv').onclick=e=>{const b=e.target.closest('[data-v]');if(b)view(b.dataset.v)};
+$('wf').onsubmit=async e=>{e.preventDefault();const q=str($('wq').value.trim(),80);if(!q){say('지켜볼 상품 이름을 적어 주세요.');return}if(await addW({q,spec:'',code:'',list:0,cat:'기타'}))$('wq').value=''};
+$('wt').onclick=async()=>{const {q,spec,code,list}=wname(),P=packW();$('wt').disabled=true;await addW({q,spec,code,list,cat:cur.cat||'기타'},P);draw()};
+$('wl').onclick=async e=>{const o=e.target.closest('[data-wo]'),x=e.target.closest('[data-wr]');if(o)return openW(o.dataset.wo);if(!x)return;const id=x.dataset.wr;if(W.rm!==id){W.rm=id;drawW();document.querySelector(`[data-wr="${id}"]`)?.focus();return}
+  W.rm='';try{await W.db.doc('watch/'+id).delete();await W.db.doc('prices/'+id).delete();say('지켜보는 상품에서 뺐습니다.')}catch(e){failW(e)}};
+$('wl').addEventListener('toggle',e=>{const d=e.target.closest?.('[data-h]');if(d)W.open=d.open?d.dataset.h:W.open===d.dataset.h?'':W.open},true);
 $('more').onclick=more;$('re').onclick=()=>{$('q').value=cur.q;scrollTo(0,0);find(cur.q)};
 $('sf').onclick=()=>busy(async set=>{const s=await S,c=cur;if(!s)return'이 화면에서는 자동 검색을 쓸 수 없습니다.';set('연관 상품을 찾고 있습니다.');const p=related(s,c);draw();const err=await p,n=relOf(c).length;if(!n&&err)return oops(err)||'연관 상품을 찾지 못했습니다. 잠시 뒤 다시 시도해 주세요.';return n?`연관 상품 ${n}개를 찾았습니다.`:'연관성 높은 상품을 찾지 못했습니다.'});
 const pick=f=>{imgs=[...imgs,...f].slice(0,caps?.images?.maxCount||1);$('pn').textContent=imgs.length?`이미지 ${imgs.length}장`:''};
