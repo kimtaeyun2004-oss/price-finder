@@ -53,11 +53,258 @@
    "list": 0,
    "q": "로얄캐닌 캣 인도어 4kg",
    "spec": ""
+  },
+  {
+   "id": "airpods-pro-3",
+   "added": "2026-12-22T18:06:01.000Z",
+   "cat": "전자제품",
+   "code": "MFHP4KH/A",
+   "list": 369000,
+   "q": "에어팟 프로 3",
+   "spec": ""
+  },
+  {
+   "id": "galaxy-buds4-pro",
+   "added": "2026-12-22T18:06:02.000Z",
+   "cat": "전자제품",
+   "code": "SM-R640",
+   "list": 0,
+   "q": "갤럭시 버즈4 프로",
+   "spec": ""
+  },
+  {
+   "id": "ipad-11-a16-128-wifi",
+   "added": "2026-12-22T18:06:03.000Z",
+   "cat": "전자제품",
+   "code": "",
+   "list": 0,
+   "q": "아이패드 11세대 A16 128GB",
+   "spec": "Wi-Fi"
+  },
+  {
+   "id": "nintendo-switch-2",
+   "added": "2026-12-22T18:06:04.000Z",
+   "cat": "전자제품",
+   "code": "",
+   "list": 0,
+   "q": "닌텐도 스위치 2 본체",
+   "spec": "본체 단품, 게임 세트 제외"
+  },
+  {
+   "id": "samsung-t7-1tb",
+   "added": "2026-12-22T18:06:05.000Z",
+   "cat": "전자제품",
+   "code": "MU-PC1T0",
+   "list": 0,
+   "q": "삼성 포터블 SSD T7 1TB",
+   "spec": ""
+  },
+  {
+   "id": "logitech-mx-master-4",
+   "added": "2026-12-22T18:06:06.000Z",
+   "cat": "전자제품",
+   "code": "",
+   "list": 0,
+   "q": "로지텍 MX Master 4 마우스",
+   "spec": "일반용, 비즈니스용 제외"
+  },
+  {
+   "id": "anker-maggo-a1664",
+   "added": "2026-12-22T18:06:07.000Z",
+   "cat": "전자제품",
+   "code": "A1664",
+   "list": 0,
+   "q": "앤커 맥고 파워뱅크 10000mAh 30W",
+   "spec": ""
+  },
+  {
+   "id": "kleannara-pure-30x30",
+   "added": "2026-12-22T18:06:08.000Z",
+   "cat": "생활용품",
+   "code": "",
+   "list": 0,
+   "q": "깨끗한나라 순수 프리미엄 3겹 화장지 30m 30롤",
+   "spec": "30롤 1팩"
+  },
+  {
+   "id": "kleenex-towel-140x24",
+   "added": "2026-12-22T18:06:09.000Z",
+   "cat": "생활용품",
+   "code": "",
+   "list": 0,
+   "q": "크리넥스 안심 3겹 키친타월 140매 24롤",
+   "spec": "4롤 6팩"
+  },
+  {
+   "id": "miel-classic-wipes-100x20",
+   "added": "2026-12-22T18:06:10.000Z",
+   "cat": "생활용품",
+   "code": "",
+   "list": 0,
+   "q": "미엘 클래식 물티슈 캡형 100매 20팩",
+   "spec": ""
+  },
+  {
+   "id": "persil-deepclean-2100x3",
+   "added": "2026-12-22T18:06:11.000Z",
+   "cat": "생활용품",
+   "code": "",
+   "list": 0,
+   "q": "퍼실 딥클린 파워젤 리필 2.1L 3개",
+   "spec": ""
+  },
+  {
+   "id": "pongpong-soda-1200x2",
+   "added": "2026-12-22T18:06:12.000Z",
+   "cat": "생활용품",
+   "code": "",
+   "list": 0,
+   "q": "퐁퐁 베이킹소다 주방세제 리필 1.2L 2개",
+   "spec": ""
+  },
+  {
+   "id": "2080-newshining-120x12",
+   "added": "2026-12-22T18:06:13.000Z",
+   "cat": "생활용품",
+   "code": "",
+   "list": 0,
+   "q": "2080 뉴샤이닝 화이트 베이직 치약 120g 12개",
+   "spec": ""
+  },
+  {
+   "id": "yuhanrox-regular-2l",
+   "added": "2026-12-22T18:06:14.000Z",
+   "cat": "생활용품",
+   "code": "",
+   "list": 0,
+   "q": "유한락스 레귤러 2L",
+   "spec": "1개"
   }
  ],
  "prices": {
+  "2080-newshining-120x12": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 17280,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 12,
+     "discounts": [],
+     "kind": "new",
+     "price": 17280,
+     "shipping": 0,
+     "store": "다나와 최저가",
+     "total": {
+      "amount": 1440,
+      "unit": "g"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=3600095",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 12,
+     "discounts": [],
+     "kind": "new",
+     "price": 17460,
+     "shipping": 0,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 1440,
+      "unit": "g"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=3600095",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 12,
+     "discounts": [],
+     "kind": "new",
+     "price": 17480,
+     "shipping": 0,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 1440,
+      "unit": "g"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=3600095",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 12,
+     "discounts": [],
+     "kind": "new",
+     "price": 17630,
+     "shipping": 2900,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 1440,
+      "unit": "g"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=3600095",
+     "via": "다나와"
+    }
+   ]
+  },
+  "airpods-pro-3": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 295540,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 295540,
+     "shipping": null,
+     "store": "다나와 최저가",
+     "url": "https://plan.danawa.com/mobile/info/?nPlanSeq=9967",
+     "via": "다나와"
+    }
+   ]
+  },
+  "anker-maggo-a1664": {
+   "at": "2026-12-22T18:08:56Z",
+   "hist": [
+    {
+     "p": 65900,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T18:08:56Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 65900,
+     "shipping": null,
+     "store": "다나와 최저가",
+     "url": "https://plan.danawa.com/info/?nPlanSeq=12948",
+     "via": "다나와"
+    }
+   ]
+  },
   "apple-pencil-pro": {
-   "at": "2026-12-22T16:04:01Z",
+   "at": "2026-12-22T18:07:28Z",
    "hist": [
     {
      "p": 167750,
@@ -73,6 +320,11 @@
      "p": 167750,
      "s": "다나와 최저가",
      "t": "2026-12-22T16:04:01Z"
+    },
+    {
+     "p": 166010,
+     "s": "190몰",
+     "t": "2026-12-22T18:07:28Z"
     }
    ],
    "miss": 0,
@@ -82,10 +334,21 @@
      "count": 1,
      "discounts": [],
      "kind": "new",
-     "price": 167750,
+     "price": 166010,
      "shipping": null,
-     "store": "다나와 최저가",
-     "url": "https://plan.danawa.com/info/?nPlanSeq=8174",
+     "store": "190몰",
+     "url": "https://prod.danawa.com/info/?pcode=52064633",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 166020,
+     "shipping": null,
+     "store": "다나와 등록 오픈마켓",
+     "url": "https://prod.danawa.com/info/?pcode=52064633",
      "via": "다나와"
     },
     {
@@ -96,13 +359,13 @@
      "price": 150500,
      "shipping": null,
      "store": "다나와 해외구매 최저가",
-     "url": "https://plan.danawa.com/info/?nPlanSeq=8174",
+     "url": "https://prod.danawa.com/info/?pcode=54217577",
      "via": "다나와"
     }
    ]
   },
   "downy-aroma-floral-8500": {
-   "at": "2026-12-22T16:04:01Z",
+   "at": "2026-12-22T18:07:28Z",
    "hist": [
     {
      "p": 30480,
@@ -118,40 +381,15 @@
      "p": 29130,
      "s": "다나와 최저가 (무료배송)",
      "t": "2026-12-22T16:04:01Z"
+    },
+    {
+     "p": 31540,
+     "s": "11번가",
+     "t": "2026-12-22T18:07:28Z"
     }
    ],
    "miss": 0,
    "offers": [
-    {
-     "asof": "",
-     "count": 1,
-     "discounts": [],
-     "kind": "new",
-     "price": 29130,
-     "shipping": 0,
-     "store": "다나와 최저가 (무료배송)",
-     "total": {
-      "amount": 8.5,
-      "unit": "L"
-     },
-     "url": "https://prod.danawa.com/info/?pcode=2692288",
-     "via": "다나와"
-    },
-    {
-     "asof": "",
-     "count": 1,
-     "discounts": [],
-     "kind": "new",
-     "price": 28820,
-     "shipping": 3000,
-     "store": "다나와 최저가",
-     "total": {
-      "amount": 8.5,
-      "unit": "L"
-     },
-     "url": "https://prod.danawa.com/info/?pcode=2692288",
-     "via": "다나와"
-    },
     {
      "asof": "",
      "count": 1,
@@ -166,11 +404,445 @@
      },
      "url": "https://www.11st.co.kr/products/2645532109",
      "via": ""
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 28820,
+     "shipping": 3000,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 8.5,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2692288",
+     "via": "다나와"
+    }
+   ]
+  },
+  "galaxy-buds4-pro": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 301920,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 301920,
+     "shipping": null,
+     "store": "다나와 최저가",
+     "url": "https://plan.danawa.com/info/?nPlanSeq=12163",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 359000,
+     "shipping": null,
+     "store": "하이마트",
+     "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0062489064",
+     "via": ""
+    }
+   ]
+  },
+  "ipad-11-a16-128-wifi": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 680000,
+     "s": "G마켓",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 680000,
+     "shipping": null,
+     "store": "G마켓",
+     "url": "https://item.gmarket.co.kr/Item?goodscode=4607139812",
+     "via": ""
+    }
+   ]
+  },
+  "kleannara-pure-30x30": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 15090,
+     "s": "다나와 등록 판매처",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 11090,
+     "shipping": 4000,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 30,
+      "unit": "롤"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=4864225",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 12270,
+     "shipping": 3000,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 30,
+      "unit": "롤"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=4864225",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 16480,
+     "shipping": 0,
+     "store": "다나와 최저가 (무료배송)",
+     "total": {
+      "amount": 30,
+      "unit": "롤"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=4864225",
+     "via": "다나와"
+    }
+   ]
+  },
+  "kleenex-towel-140x24": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 34800,
+     "s": "11번가",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "2026-11-04",
+     "count": 6,
+     "discounts": [],
+     "kind": "new",
+     "price": 34800,
+     "shipping": 0,
+     "store": "11번가",
+     "total": {
+      "amount": 24,
+      "unit": "롤"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=102017648",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-11-04",
+     "count": 6,
+     "discounts": [],
+     "kind": "new",
+     "price": 34810,
+     "shipping": 0,
+     "store": "G마켓",
+     "total": {
+      "amount": 24,
+      "unit": "롤"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=102017648",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-11-04",
+     "count": 6,
+     "discounts": [],
+     "kind": "new",
+     "price": 34810,
+     "shipping": 0,
+     "store": "옥션",
+     "total": {
+      "amount": 24,
+      "unit": "롤"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=102017648",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-11-04",
+     "count": 6,
+     "discounts": [],
+     "kind": "new",
+     "price": 45680,
+     "shipping": 0,
+     "store": "패션플러스",
+     "total": {
+      "amount": 24,
+      "unit": "롤"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=102017648",
+     "via": "다나와"
+    },
+    {
+     "asof": "2026-11-04",
+     "count": 6,
+     "discounts": [],
+     "kind": "new",
+     "price": 50070,
+     "shipping": 0,
+     "store": "동원몰",
+     "total": {
+      "amount": 24,
+      "unit": "롤"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=102017648",
+     "via": "다나와"
+    }
+   ]
+  },
+  "logitech-mx-master-4": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 169000,
+     "s": "코오롱몰",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 169000,
+     "shipping": null,
+     "store": "코오롱몰",
+     "url": "https://www.kolonmall.com/Brands/logitech/Product/K1770345720991065BK01",
+     "via": ""
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 179000,
+     "shipping": null,
+     "store": "하이마트",
+     "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0054660426",
+     "via": ""
+    }
+   ]
+  },
+  "miel-classic-wipes-100x20": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 23260,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 20,
+     "discounts": [],
+     "kind": "new",
+     "price": 23260,
+     "shipping": null,
+     "store": "다나와 최저가",
+     "total": {
+      "amount": 2000,
+      "unit": "매"
+     },
+     "url": "https://plan.danawa.com/info/?nPlanSeq=12565",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 20,
+     "discounts": [],
+     "kind": "new",
+     "price": 26900,
+     "shipping": null,
+     "store": "11번가",
+     "total": {
+      "amount": 2000,
+      "unit": "매"
+     },
+     "url": "https://www.11st.co.kr/products/2114215558",
+     "via": ""
+    }
+   ]
+  },
+  "nintendo-switch-2": {
+   "hist": [],
+   "miss": 1,
+   "offers": []
+  },
+  "persil-deepclean-2100x3": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 29200,
+     "s": "11번가 늘푸른테크",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "2026-07-07",
+     "count": 3,
+     "discounts": [],
+     "kind": "new",
+     "price": 29200,
+     "shipping": 0,
+     "store": "11번가 늘푸른테크",
+     "total": {
+      "amount": 6.3,
+      "unit": "L"
+     },
+     "url": "https://www.11st.co.kr/products/9300101905",
+     "via": ""
+    }
+   ]
+  },
+  "pongpong-soda-1200x2": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 8450,
+     "s": "다나와 최저가 (무료배송)",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 2,
+     "discounts": [],
+     "kind": "new",
+     "price": 8450,
+     "shipping": 0,
+     "store": "다나와 최저가 (무료배송)",
+     "total": {
+      "amount": 2.4,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2511070",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 2,
+     "discounts": [],
+     "kind": "new",
+     "price": 8900,
+     "shipping": 0,
+     "store": "휴블리스마켓",
+     "total": {
+      "amount": 2.4,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2511070",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 2,
+     "discounts": [],
+     "kind": "new",
+     "price": 9020,
+     "shipping": 0,
+     "store": "LG생활건강",
+     "total": {
+      "amount": 2.4,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2511070",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 2,
+     "discounts": [],
+     "kind": "new",
+     "price": 9350,
+     "shipping": 0,
+     "store": "현대Hmall",
+     "total": {
+      "amount": 2.4,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2511070",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 2,
+     "discounts": [],
+     "kind": "new",
+     "price": 7150,
+     "shipping": 3000,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 2.4,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2511070",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 2,
+     "discounts": [],
+     "kind": "new",
+     "price": 8000,
+     "shipping": 3000,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 2.4,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=2511070",
+     "via": "다나와"
     }
    ]
   },
   "roundlab-dokdo-toner-200": {
-   "at": "2026-12-22T16:04:01Z",
+   "at": "2026-12-22T18:07:28Z",
    "hist": [
     {
      "p": 12920,
@@ -186,6 +858,11 @@
      "p": 12920,
      "s": "G마켓",
      "t": "2026-12-22T16:04:01Z"
+    },
+    {
+     "p": 12920,
+     "s": "G마켓",
+     "t": "2026-12-22T18:07:28Z"
     }
    ],
    "miss": 0,
@@ -223,7 +900,7 @@
    ]
   },
   "royal-canin-indoor-4kg": {
-   "at": "2026-12-22T16:04:01Z",
+   "at": "2026-12-22T18:07:28Z",
    "hist": [
     {
      "p": 50320,
@@ -239,6 +916,11 @@
      "p": 39000,
      "s": "다나와 최저가",
      "t": "2026-12-22T16:04:01Z"
+    },
+    {
+     "p": 39000,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T18:07:28Z"
     }
    ],
    "miss": 0,
@@ -260,8 +942,87 @@
     }
    ]
   },
+  "samsung-t7-1tb": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
+    {
+     "p": 264600,
+     "s": "아트박스",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 264600,
+     "shipping": 0,
+     "store": "아트박스",
+     "url": "https://prod.danawa.com/info/?pcode=11367381",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 273600,
+     "shipping": 0,
+     "store": "다나와 등록 판매처",
+     "url": "https://prod.danawa.com/info/?pcode=11367324",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 287250,
+     "shipping": 0,
+     "store": "다나와 등록 판매처",
+     "url": "https://prod.danawa.com/info/?pcode=11367381",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 294000,
+     "shipping": null,
+     "store": "11번가",
+     "url": "https://www.11st.co.kr/products/4047261624",
+     "via": ""
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 305000,
+     "shipping": 0,
+     "store": "G마켓",
+     "url": "https://item.gmarket.co.kr/Item?goodsCode=2368126957",
+     "via": ""
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 319000,
+     "shipping": 0,
+     "store": "하이마트",
+     "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0014575137",
+     "via": ""
+    }
+   ]
+  },
   "shin-ramyun-40": {
-   "at": "2026-12-22T16:04:01Z",
+   "at": "2026-12-22T18:07:28Z",
    "hist": [
     {
      "p": 27760,
@@ -277,6 +1038,11 @@
      "p": 33460,
      "s": "11번가",
      "t": "2026-12-22T16:04:01Z"
+    },
+    {
+     "p": 27760,
+     "s": "다나와 최저가",
+     "t": "2026-12-22T18:07:28Z"
     }
    ],
    "miss": 0,
@@ -286,30 +1052,15 @@
      "count": 40,
      "discounts": [],
      "kind": "new",
-     "price": 33460,
+     "price": 27760,
      "shipping": null,
-     "store": "11번가",
+     "store": "다나와 최저가",
      "total": {
       "amount": 4800,
       "unit": "g"
      },
-     "url": "https://www.11st.co.kr/products/8042598878",
-     "via": ""
-    },
-    {
-     "asof": "",
-     "count": 40,
-     "discounts": [],
-     "kind": "new",
-     "price": 35250,
-     "shipping": null,
-     "store": "11번가 CJ온스타일",
-     "total": {
-      "amount": 4800,
-      "unit": "g"
-     },
-     "url": "https://www.11st.co.kr/products/6342267693",
-     "via": ""
+     "url": "https://plan.danawa.com/info/?nPlanSeq=7522",
+     "via": "다나와"
     },
     {
      "asof": "",
@@ -331,21 +1082,6 @@
      "count": 40,
      "discounts": [],
      "kind": "new",
-     "price": 36430,
-     "shipping": null,
-     "store": "11번가 롯데아이몰",
-     "total": {
-      "amount": 4800,
-      "unit": "g"
-     },
-     "url": "https://www.11st.co.kr/products/9424901383",
-     "via": ""
-    },
-    {
-     "asof": "",
-     "count": 40,
-     "discounts": [],
-     "kind": "new",
      "price": 36620,
      "shipping": null,
      "store": "11번가 CJ온스타일",
@@ -355,56 +1091,11 @@
      },
      "url": "https://www.11st.co.kr/products/9388169780",
      "via": ""
-    },
-    {
-     "asof": "",
-     "count": 40,
-     "discounts": [],
-     "kind": "new",
-     "price": 39800,
-     "shipping": 0,
-     "store": "11번가 sotongin",
-     "total": {
-      "amount": 4800,
-      "unit": "g"
-     },
-     "url": "https://www.11st.co.kr/products/9444021647",
-     "via": ""
-    },
-    {
-     "asof": "",
-     "count": 40,
-     "discounts": [],
-     "kind": "new",
-     "price": 46000,
-     "shipping": null,
-     "store": "11번가 벨라돌체",
-     "total": {
-      "amount": 4800,
-      "unit": "g"
-     },
-     "url": "https://m.11st.co.kr/products/8813589040",
-     "via": ""
-    },
-    {
-     "asof": "",
-     "count": 40,
-     "discounts": [],
-     "kind": "new",
-     "price": 54740,
-     "shipping": null,
-     "store": "11번가 bnskorea99",
-     "total": {
-      "amount": 4800,
-      "unit": "g"
-     },
-     "url": "https://www.11st.co.kr/products/9439769247",
-     "via": ""
     }
    ]
   },
   "sidiz-t50-air": {
-   "at": "2026-12-22T16:04:01Z",
+   "at": "2026-12-22T18:07:28Z",
    "hist": [
     {
      "p": 421400,
@@ -420,6 +1111,11 @@
      "p": 421400,
      "s": "할인정품스토어",
      "t": "2026-12-22T16:04:01Z"
+    },
+    {
+     "p": 421400,
+     "s": "할인정품스토어",
+     "t": "2026-12-22T18:07:28Z"
     }
    ],
    "miss": 0,
@@ -456,25 +1152,87 @@
      "store": "G마켓",
      "url": "https://prod.danawa.com/info/?pcode=4423224",
      "via": "다나와"
-    },
+    }
+   ]
+  },
+  "yuhanrox-regular-2l": {
+   "at": "2026-12-22T18:07:28Z",
+   "hist": [
     {
-     "asof": "2026-10-31",
+     "p": 6120,
+     "s": "다나와 최저가 (무료배송)",
+     "t": "2026-12-22T18:07:28Z"
+    }
+   ],
+   "miss": 0,
+   "offers": [
+    {
+     "asof": "",
      "count": 1,
      "discounts": [],
      "kind": "new",
-     "price": 565000,
+     "price": 6120,
      "shipping": 0,
-     "store": "HI마트",
-     "url": "https://prod.danawa.com/info/?pcode=4423224",
+     "store": "다나와 최저가 (무료배송)",
+     "total": {
+      "amount": 2,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=1037544",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 4120,
+     "shipping": 3000,
+     "store": "G마켓",
+     "total": {
+      "amount": 2,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=1037544",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 4500,
+     "shipping": 3000,
+     "store": "11번가",
+     "total": {
+      "amount": 2,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=1037544",
+     "via": "다나와"
+    },
+    {
+     "asof": "",
+     "count": 1,
+     "discounts": [],
+     "kind": "new",
+     "price": 5030,
+     "shipping": 3000,
+     "store": "다나와 등록 판매처",
+     "total": {
+      "amount": 2,
+      "unit": "L"
+     },
+     "url": "https://prod.danawa.com/info/?pcode=1037544",
      "via": "다나와"
     }
    ]
   }
  },
  "job": {
-  "at": "2026-12-22T16:04:01Z",
-  "miss": 0,
-  "ok": 6,
+  "at": "2026-12-22T18:07:28Z",
+  "miss": 1,
+  "ok": 19,
   "when": "매일 오전 11:50, 오후 8:50쯤"
  }
 }
