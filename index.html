@@ -32,11 +32,7 @@ aside,.main{display:grid;gap:36px}.main{gap:40px}
 #tt h2{font-size:clamp(23px,3vw,29px);font-weight:700;letter-spacing:-.035em;line-height:1.3}#tt p{margin-top:4px}
 #tt{margin-bottom:-20px}
 .ben label{display:flex;align-items:center;gap:10px;min-height:40px;cursor:pointer}.chk{margin:8px 0}
-.ben summary{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;margin-top:14px;border-top:1px solid var(--line);padding-top:8px;font-weight:600;cursor:pointer;list-style:none}.ben summary::-webkit-details-marker{display:none}
-.ben summary::after{content:"";flex:none;width:7px;height:7px;margin:0 4px 4px 0;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg)}.ben details[open] summary::after{transform:rotate(225deg);margin-bottom:-4px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;padding-top:6px}
-.chips button{min-height:38px;padding:0 11px;border:1px solid var(--line);border-radius:6px;font-size:14px}.chips button:hover{border-color:var(--edge)}
-.chips button[aria-pressed=true]{background:var(--b);color:var(--on);border-color:var(--b);font-weight:600}
 .win{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:12px}
 .win>div{padding:26px 28px}.win .r{border-left:1px solid var(--line);background:var(--tint);border-radius:0 11px 11px 0}.win .none{grid-column:1/-1}
 .win .lb{font-weight:600}.win .p{font-size:clamp(40px,5vw,54px);font-weight:800;letter-spacing:-.045em;line-height:1.15;color:var(--red);white-space:nowrap}.win .p small{font-size:.5em;font-weight:700;letter-spacing:-.02em;margin-left:2px}
@@ -59,11 +55,11 @@ aside,.main{display:grid;gap:36px}.main{gap:40px}
 .rec{border-top:1px solid var(--line);margin-top:10px}.rec li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line)}
 .rec .r{flex:1;text-align:left;padding:10px 0;min-height:48px}.rec b{font-weight:600}.rec .r span{display:block;font-size:13px;color:var(--dim)}.rec .r:hover b{color:var(--b)}.rec .d{font-size:13px;color:var(--dim);padding:12px 0 12px 8px}
 footer{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding-block:22px 36px}footer p{max-width:95ch;margin-bottom:4px}
-@media(max-width:980px){main{display:flex;flex-direction:column;align-items:stretch;gap:32px;padding-block:26px 48px}aside,.main{display:contents}#tt{margin-bottom:-14px}#tt,.win{order:1}.ben{order:2;border:1px solid var(--line);border-radius:12px;padding:16px 18px 10px}.chk{display:flex;flex-wrap:wrap;gap:0 22px;margin:4px 0}.ben summary{margin-top:6px}.chips{padding-bottom:10px}.main>section:not(.win):not(#tt){order:3}.recs{order:4}}
+@media(max-width:980px){main{display:flex;flex-direction:column;align-items:stretch;gap:32px;padding-block:26px 48px}aside,.main{display:contents}#tt{margin-bottom:-14px}#tt,.win{order:1}.ben{order:2;border:1px solid var(--line);border-radius:12px;padding:16px 18px 10px}.chk{display:flex;flex-wrap:wrap;gap:0 22px;margin:4px 0}.chips{padding-bottom:10px}.main>section:not(.win):not(#tt){order:3}.recs{order:4}}
 @media(max-width:640px){.in{padding-inline:16px}header{padding-block:16px 6px}header .in{display:block}h1{font-size:22px;margin-bottom:10px}.find input{font-size:16px;padding:0 12px}.find button{padding:0 16px}
 .win{display:block}.win>div{padding:20px 18px}.win .r{border-left:0;border-top:1px solid var(--line);border-radius:0 0 11px 11px}
 .th{display:none}.of{border-top:1px solid var(--line)}.of li{grid-template-columns:16px minmax(0,1fr) auto;gap:6px 10px;padding:14px 0}.cs{display:flex;flex-wrap:wrap;gap:0 12px;order:4;grid-column:2/-1;font-size:13px}.cs i{position:static;width:auto;height:auto;clip-path:none;font-style:normal;color:var(--dim);margin-right:4px}
-.add{grid-template-columns:repeat(2,minmax(0,1fr))}.add button{grid-column:1/-1}.chips button{min-height:44px}}
+.add{grid-template-columns:repeat(2,minmax(0,1fr))}.add button{grid-column:1/-1}.chips button{min-height:42px}}
 .mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(146px,1fr));gap:8px;margin-top:16px}
 .mods button{text-align:left;padding:11px 14px;border:1px solid var(--line);border-radius:8px;min-height:62px}.mods button:hover{border-color:var(--edge)}.mods b{display:block;font-weight:600;line-height:1.35}.mods span{font-size:13px;color:var(--dim)}
 .mods button[aria-pressed=true]{border-color:var(--b);box-shadow:inset 0 0 0 1px var(--b)}.mods button[aria-pressed=true] b{color:var(--b)}
@@ -74,45 +70,297 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding-
 .rel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px}.rel h4{margin:0;font-size:14px;font-weight:600;color:var(--dim);padding-bottom:8px;border-bottom:1px solid var(--line)}
 .rel .sim{margin:0;padding:0}.sim li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.sim b{font-weight:600;line-height:1.4}.sim p{font-size:13px;color:var(--dim)}.sim p a{text-decoration:underline;text-underline-offset:3px}.sim div:last-child{text-align:right}.sim strong{display:block;font-weight:600;white-space:nowrap}.sim button{padding:0;min-height:44px;color:var(--b);font-weight:600;white-space:nowrap}
 @media(max-width:760px){.rel{grid-template-columns:minmax(0,1fr)}}
-.tabs{border-bottom:1px solid var(--line)}.tabs .in{display:flex;gap:24px}.tabs button{padding-inline:0;min-height:48px;font-weight:600;color:var(--dim);border-bottom:2px solid transparent}.tabs button[aria-pressed=true]{color:var(--b);border-color:var(--b)}
+.tabs{border-bottom:1px solid var(--line)}.tabs .in{display:flex;gap:24px}.tabs button{padding-inline:0;min-height:48px;font-weight:600;color:var(--dim)}.tabs button[aria-pressed=true]{color:var(--b)}
 #mw{display:block}#mw h2{font-size:clamp(23px,3vw,29px);font-weight:700;letter-spacing:-.035em;line-height:1.3}#mw>p{margin-top:4px;max-width:80ch}.warn{color:var(--red);font-weight:600}
 .wc{padding:0;margin:16px 0}.wa{display:flex;gap:8px;max-width:640px;margin:18px 0 26px}.wa input{flex:1;height:46px;padding:0 14px;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--edge);border-radius:8px}.wa input::placeholder{color:var(--dim)}.wa button{min-height:46px;padding:0 20px;border-radius:8px;background:var(--b);color:var(--on);font-weight:600;white-space:nowrap}
 .wl{border-top:1px solid var(--edge)}.wl li{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 170px auto;gap:8px 28px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}.wl h3{font-size:16px;font-weight:600}.wl p{font-size:13px;color:var(--dim)}.wl a{text-decoration:underline;text-underline-offset:3px}
 .wl .now{font-size:20px;font-weight:700;letter-spacing:-.03em;line-height:1.35;color:var(--ink)}.wl .now i{font:600 13px/1 inherit;font-style:normal;font-size:13px;letter-spacing:0;color:var(--dim);margin-left:6px;white-space:nowrap}.wl .now i.dn{color:var(--red)}
 .wl svg{display:block;width:100%;height:44px;overflow:visible}.wl .ac{display:flex;gap:4px 14px;flex-wrap:wrap;justify-content:flex-end}.wl .ac button{padding-inline:0;min-height:44px;font-weight:600;color:var(--b);white-space:nowrap}.wl .ac .rm{color:var(--dim);font-weight:400}
-.wl details{grid-column:1/-1;font-size:13px;color:var(--dim)}.wl summary{cursor:pointer;min-height:28px;width:max-content}.wl table{border-collapse:collapse;margin:4px 0 6px}.wl td{padding:4px 22px 4px 0;color:var(--ink)}
+.wl details{grid-column:1/-1;font-size:13px;color:var(--dim)}.wl table{border-collapse:collapse;margin:4px 0 6px}.wl td{padding:4px 22px 4px 0;color:var(--ink)}
 @media(max-width:860px){.wl li{grid-template-columns:minmax(0,1fr) 130px}.wl .ac{grid-column:1/-1;justify-content:flex-start}.wl li>div:first-child{grid-column:1/-1}.wa button{padding:0 16px}}
-</style></head><body>
+</style><style id="mo-css">
+/* UI 모션 36 + UI 요소 6. 앱의 색은 --mo, --mo-on, --mo-bg, --mo-ink, --mo-dim, --mo-line, --mo-tint, --mo-hot 로 바꾼다 */
+:root{--mo:#1a6b52;--mo-on:#fff;--mo-bg:Canvas;--mo-ink:CanvasText;--mo-dim:GrayText;--mo-line:#8884;--mo-tint:#8882;--mo-hot:#d92d3a;--mo-e:cubic-bezier(.3,1.5,.5,1);--mo-b:0px}
+.mo-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.mo-lay{position:fixed;inset:0;pointer-events:none;z-index:90;overflow:hidden}
+.mo-lay>*{position:absolute}
+/* 1 좋아요, 4 북마크, 6 찜 */
+.mo-ic{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;padding:0;border:0;background:none;color:var(--mo-dim);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mo-ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;transition:fill .2s,transform .3s var(--mo-e)}
+.mo-ic:active svg{transform:scale(.8)}
+.mo-ic[aria-pressed=true]{color:var(--mo-hot)}.mo-ic[aria-pressed=true] svg{fill:currentColor}
+.mo-ic.mk[aria-pressed=true]{color:var(--mo)}
+.mo-wish{position:absolute;top:6px;right:6px;z-index:1}.mo-wish svg{box-sizing:content-box;width:18px;height:18px;padding:7px;border-radius:50%;background:var(--mo-bg);box-shadow:0 0 0 1px var(--mo-line)}
+/* 5 별점 */
+.mo-stars{display:inline-flex}.mo-stars button{width:32px;height:44px;padding:0;border:0;background:none;color:var(--mo-line);cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.mo-stars svg{width:23px;height:23px;fill:none;stroke:var(--mo-dim);stroke-width:1.6;stroke-linejoin:round}.mo-stars .on svg{fill:#f2a900;stroke:#f2a900}
+/* 7 토스트, 8 스낵바 */
+.mo-tell{position:fixed;left:16px;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px) + var(--mo-b));z-index:95;display:grid;justify-items:center;pointer-events:none}
+.mo-tell>div{pointer-events:auto;position:relative;overflow:hidden;display:flex;align-items:center;gap:10px;max-width:min(520px,100%);min-height:46px;padding:10px 18px;border-radius:23px;background:var(--mo-ink);color:var(--mo-bg);font-size:14px;line-height:1.45;font-weight:500;box-shadow:0 6px 24px #0004}
+.mo-tell .sn{width:min(520px,100%);border-radius:10px;padding:4px 6px 4px 16px;min-height:52px}.mo-tell .sn span{flex:1}
+.mo-tell button{min-height:44px;padding:0 12px;border:0;background:none;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer;white-space:nowrap}
+.mo-tell .sn>i{position:absolute;left:0;bottom:0;height:3px;width:100%;background:currentColor;opacity:.5;transform-origin:0 50%}
+.mo-tell svg{width:20px;height:20px;flex:none}
+/* 9 알림 배지, 10 닷, 11 라이브, 35 펄스 */
+.mo-n{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--mo-hot);color:#fff;font-size:11px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums;animation:mo-in .4s var(--mo-e)}
+.mo-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mo-hot);flex:none;animation:mo-in .4s var(--mo-e)}
+.mo-live{display:inline-flex;align-items:center;gap:5px;height:20px;padding:0 8px;border-radius:4px;background:#d0021b;color:#fff;font-size:12px;font-weight:700;line-height:1;white-space:nowrap}
+.mo-live::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:mo-blink 1.4s ease-in-out infinite}
+.mo-pulse{position:relative;display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mo);flex:none}
+.mo-pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;animation:mo-pulse 1.8s ease-out infinite}
+@keyframes mo-in{from{transform:scale(0)}}@keyframes mo-blink{50%{opacity:.25}}@keyframes mo-pulse{from{opacity:.6}to{transform:scale(3.2);opacity:0}}
+/* 13 스위치, 14 체크박스, 16 라디오 */
+input.mo-sw,input.mo-ck,input.mo-rd{appearance:none;-webkit-appearance:none;margin:0;flex:none;cursor:pointer;position:relative;padding:0}
+input.mo-sw{width:46px;height:28px;border-radius:14px;border:0;background:var(--mo-sw,#8a8f98);transition:background .22s}
+input.mo-sw::before{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:11px;background:#fff;box-shadow:0 1px 3px #0005;transition:transform .28s var(--mo-e),width .15s}
+input.mo-sw:active::before{width:26px}input.mo-sw:checked{background:var(--mo)}input.mo-sw:checked::before{transform:translateX(18px)}input.mo-sw:checked:active::before{transform:translateX(14px)}
+input.mo-ck{width:22px;height:22px;border:2px solid var(--mo-dim);border-radius:6px;background:none;transition:background .18s,border-color .18s,transform .25s var(--mo-e)}
+input.mo-ck::before{content:"";position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid var(--mo-on);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);transition:transform .25s var(--mo-e)}
+input.mo-ck:active,input.mo-rd:active{transform:scale(.86)}input.mo-ck:checked{background:var(--mo);border-color:var(--mo)}input.mo-ck:checked::before{transform:rotate(45deg) scale(1)}
+input.mo-rd{width:22px;height:22px;border:2px solid var(--mo-dim);border-radius:50%;background:none;transition:border-color .18s,transform .25s var(--mo-e)}
+input.mo-rd::before{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--mo);transform:scale(0);transition:transform .25s var(--mo-e)}
+input.mo-rd:checked{border-color:var(--mo)}input.mo-rd:checked::before{transform:none}
+.mo-opt{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}.mo-opt>span{flex:1}
+/* 15 체크 그리기 */
+.mo-chk{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.mo-chk circle{stroke-dasharray:60;animation:mo-draw .45s ease-out both;--l:60}.mo-chk path{stroke-dasharray:16;animation:mo-draw .3s .32s ease-out both;--l:16}
+@keyframes mo-draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+/* 17 칩 */
+.mo-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.mo-chips::-webkit-scrollbar{display:none}
+.mo-chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--mo-line);border-radius:20px;background:none;color:inherit;font:inherit;font-size:14px;font-weight:500;cursor:pointer;transition:background .18s,color .18s,border-color .18s,transform .25s var(--mo-e)}
+.mo-chip:active{transform:scale(.94)}.mo-chip[aria-pressed=true]{background:var(--mo);border-color:var(--mo);color:var(--mo-on);font-weight:600}
+/* 18 스테퍼 */
+.mo-step{display:inline-flex;align-items:center;border:1px solid var(--mo-line);border-radius:22px;height:44px}
+.mo-step button{width:42px;height:42px;padding:0;border:0;background:none;color:inherit;font:400 20px/1 inherit;font-size:20px;cursor:pointer;border-radius:21px;text-align:center}.mo-step button:active{background:var(--mo-tint)}.mo-step button:disabled{opacity:.3;cursor:default}
+.mo-step b{min-width:44px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+/* 19 세그먼트, 20 탭: 표시가 앞 자리에서 새 자리로 미끄러진다 */
+.mo-seg,.mo-tab{position:relative;isolation:isolate}
+.mo-ind{position:absolute;margin:0!important;padding:0!important;z-index:-1;left:0;top:0;pointer-events:none;border-radius:inherit;background:var(--mo-ind,var(--mo))}
+.mo-tab>.mo-ind{top:auto;bottom:0;height:3px!important;border-radius:3px 3px 0 0;z-index:1}
+/* 21 페이지 인디케이터 */
+.mo-pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}.mo-pages::-webkit-scrollbar{display:none}.mo-pages>*{flex:none;width:100%;scroll-snap-align:start}
+.mo-pg{display:flex;justify-content:center;align-items:center}.mo-pg button{width:24px;height:32px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.mo-pg i{width:7px;height:7px;border-radius:4px;background:var(--mo-dim);opacity:.45;transition:width .25s,opacity .25s,background .25s}.mo-pg [aria-current=true] i{width:20px;opacity:1;background:var(--mo)}
+/* 22 당겨서 새로고침 */
+.mo-ptr{height:0;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;color:var(--mo-dim);font-size:14px;font-weight:600}.mo-ptr.back{transition:height .25s ease-out}
+.mo-ptr>span{flex:none;height:60px;display:flex;align-items:center;gap:10px}.mo-ptr svg{width:22px;height:22px;color:var(--mo);transform:rotate(calc(var(--p,0)*270deg))}
+.mo-ptr circle{fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:calc(var(--p,0)*42) 60}.mo-ptr.on svg{animation:mo-spin .8s linear infinite}
+/* 23 무한 스크롤 */
+.mo-end{display:grid;place-items:center;height:64px;color:var(--mo)}
+/* 24 스크롤 진행 바, 25 진행 바, 26 무한 진행 */
+.mo-read{position:absolute;left:0;right:0;bottom:0;height:3px;transform:scaleX(0);transform-origin:0 50%;background:var(--mo-rd,var(--mo));pointer-events:none;z-index:2}
+.mo-bar{display:block;height:6px;border-radius:3px;background:var(--mo-line);overflow:hidden;position:relative}
+.mo-bar>i{display:block;height:100%;border-radius:3px;background:var(--mo);width:var(--b);animation:mo-w .6s cubic-bezier(.2,.8,.2,1)}@keyframes mo-w{from{width:var(--a)}}
+.mo-ind-bar{position:relative;height:3px;overflow:hidden;background:var(--mo-line)}.mo-ind-bar::before{content:"";position:absolute;inset:0;width:35%;background:var(--mo);border-radius:2px;animation:mo-go 1.2s ease-in-out infinite}@keyframes mo-go{from{transform:translateX(-100%)}to{transform:translateX(290%)}}
+/* 27 단계 표시 */
+.mo-steps{display:flex;list-style:none;margin:0;padding:0;font-size:13px;color:var(--mo-dim)}.mo-steps li{flex:1;position:relative;text-align:center;padding-top:26px;line-height:1.35}
+.mo-steps li::before{content:"";position:absolute;left:50%;top:3px;width:14px;height:14px;margin-left:-8px;border:2px solid var(--mo-dim);border-radius:50%;background:var(--mo-bg);z-index:1;transition:.25s;box-sizing:content-box;width:12px;height:12px}
+.mo-steps li+li::after{content:"";position:absolute;right:calc(50% + 8px);left:calc(-50% + 8px);top:10px;height:2px;background:linear-gradient(var(--mo),var(--mo)) 0/0 100% no-repeat var(--mo-line)}
+.mo-steps .ok::before{background:var(--mo);border-color:var(--mo)}.mo-steps li.ok+li::after{background-size:100% 100%;transition:background-size .4s}.mo-steps .cur::before{border-color:var(--mo);animation:mo-cur 1.4s ease-in-out infinite}.mo-steps .cur{color:var(--mo-ink);font-weight:700}
+@keyframes mo-cur{50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--mo) 28%,transparent)}}
+/* 28 원형 진행 */
+.mo-ring{position:relative;display:inline-grid;place-items:center;width:var(--s,44px);height:var(--s,44px);flex:none;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.mo-ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}.mo-ring circle{fill:none;stroke-width:3.5;stroke:var(--mo-line)}
+.mo-ring circle+circle{stroke:var(--mo);stroke-linecap:round;stroke-dasharray:100 200;stroke-dashoffset:calc(100 - var(--b));animation:mo-rg .7s cubic-bezier(.2,.8,.2,1)}@keyframes mo-rg{from{stroke-dashoffset:calc(100 - var(--a))}}
+/* 29 숫자 롤링: 구르는 동안에만 칸으로 나뉘고 끝나면 보통 글자로 돌아온다 */
+.mo-roll{display:inline-flex;overflow:hidden;height:1.2em;line-height:1.2;vertical-align:bottom;font-variant-numeric:tabular-nums}.mo-roll>i{display:block;font-style:normal;white-space:pre}
+/* 30 버튼 로딩, 31 스피너, 32 점 로딩 */
+.mo-spin{width:20px;height:20px;flex:none;animation:mo-spin .8s linear infinite}.mo-spin circle{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:38 60}@keyframes mo-spin{to{transform:rotate(1turn)}}
+.mo-busy{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;cursor:progress!important}.mo-busy .mo-spin{width:17px;height:17px}
+.mo-dots{display:inline-flex;gap:4px;align-items:center;height:1em}.mo-dots i{width:5px;height:5px;border-radius:50%;background:currentColor;animation:mo-dt 1.2s infinite ease-in-out}.mo-dots i:nth-child(2){animation-delay:.15s}.mo-dots i:nth-child(3){animation-delay:.3s}
+@keyframes mo-dt{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+/* 33 스켈레톤(깜빡임), 34 시머(빛이 지나감) */
+.mo-sk{display:grid;gap:10px;padding:16px 0;animation:mo-fade 1.3s ease-in-out infinite alternate}.mo-sk i{display:block;height:14px;border-radius:5px;background:var(--mo-line)}@keyframes mo-fade{to{opacity:.45}}
+.mo-shim{position:relative;overflow:hidden;background-color:var(--mo-tint)!important}.mo-shim::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 25%,color-mix(in srgb,var(--mo-bg) 75%,transparent) 50%,transparent 75%);animation:mo-sh 1.3s linear infinite}@keyframes mo-sh{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+/* 36 타이핑 인디케이터 */
+.mo-type{display:flex;align-items:center;gap:10px;font-size:14px}.mo-type>b{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--mo);color:var(--mo-on);font-size:13px}
+.mo-type>span:nth-child(2){flex:none;display:flex;align-items:center;height:32px;padding:0 13px;border-radius:16px 16px 16px 4px;background:var(--mo-bg);box-shadow:0 0 0 1px var(--mo-line);color:var(--mo-dim)}
+/* 37 아코디언 */
+.mo-acc{border-bottom:1px solid var(--mo-line);overflow:hidden}.mo-acc>summary{display:flex;align-items:center;gap:12px;min-height:48px;cursor:pointer;list-style:none;font-weight:600}.mo-acc>summary::-webkit-details-marker{display:none}
+.mo-acc>summary::after{content:"";flex:none;margin-left:auto;width:14px;height:14px;background:linear-gradient(var(--mo),var(--mo)) 50%/14px 2px no-repeat,linear-gradient(var(--mo),var(--mo)) 50%/2px 14px no-repeat;transition:transform .3s,background-size .3s}.mo-acc.up>summary::after{background-size:14px 2px,2px 0;transform:rotate(180deg)}
+.mo-acc>div{padding-bottom:14px}
+/* 38 멀티셀렉트 */
+.mo-ms{border:0;margin:0;padding:0;min-width:0}.mo-ms>p{display:flex;justify-content:space-between;align-items:center;margin:0 0 4px;font-size:13px;color:var(--mo-dim)}.mo-ms>p b{color:var(--mo);font-variant-numeric:tabular-nums}
+.mo-ms label{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 10px;border-radius:8px;cursor:pointer;transition:background .2s}.mo-ms label+label{margin-top:2px}.mo-ms label:has(:checked){background:color-mix(in srgb,var(--mo) 11%,transparent)}
+/* 41 슬라이더 */
+.mo-sl{display:block}.mo-sl>span{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.mo-sl b{color:var(--mo);font-variant-numeric:tabular-nums}
+input.mo-rg{appearance:none;-webkit-appearance:none;display:block;width:100%;height:44px;margin:0;padding:0;border:0;background:none;cursor:pointer;touch-action:pan-y}
+input.mo-rg::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(var(--mo),var(--mo)) 0/var(--p,0%) 100% no-repeat var(--mo-line)}input.mo-rg::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(var(--mo),var(--mo)) 0/var(--p,0%) 100% no-repeat var(--mo-line)}
+input.mo-rg::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-9px;border:3px solid var(--mo);border-radius:50%;background:var(--mo-bg);transition:transform .2s var(--mo-e)}input.mo-rg::-moz-range-thumb{box-sizing:border-box;width:24px;height:24px;border:3px solid var(--mo);border-radius:50%;background:var(--mo-bg)}input.mo-rg:active::-webkit-slider-thumb{transform:scale(1.25)}
+/* 42 드롭다운 */
+.mo-dd{position:relative;display:inline-block;min-width:150px;font-size:14px}.mo-dd>button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:0 14px;border:1px solid var(--mo-line);border-radius:9px;background:var(--mo-bg);color:var(--mo-ink);font:inherit;font-weight:600;text-align:left;cursor:pointer}
+.mo-dd>button::after{content:"";flex:none;margin:-4px 2px 0 auto;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .25s,margin .25s}.mo-dd>[aria-expanded=true]::after{transform:rotate(225deg);margin-top:4px}
+.mo-dd ul{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);margin:0;padding:5px;list-style:none;max-height:260px;overflow:auto;border:1px solid var(--mo-line);border-radius:11px;background:var(--mo-bg);color:var(--mo-ink);box-shadow:0 10px 30px #0003;transform-origin:50% 0;animation:mo-dd .18s cubic-bezier(.2,.9,.3,1.200)}.mo-dd ul.top{top:auto;bottom:calc(100% + 6px);transform-origin:50% 100%}
+.mo-dd li{display:flex;align-items:center;min-height:42px;padding:0 10px;border-radius:7px;cursor:pointer}.mo-dd li.at{background:var(--mo-tint)}.mo-dd li[aria-selected=true]{color:var(--mo);font-weight:700}@keyframes mo-dd{from{opacity:0;transform:scaleY(.8) translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){[class*=mo-],[class*=mo-]::before,[class*=mo-]::after,[class*=mo-] *{animation-duration:.01s!important;animation-iteration-count:1!important;animation-delay:0s!important;transition:none!important}.mo-spin,.mo-ptr.on svg{animation-duration:3s!important;animation-iteration-count:infinite!important}}
+</style><style>
+/* UI 모션: 색과 자리 */
+:root{--mo:var(--b);--mo-on:var(--on);--mo-bg:var(--bg);--mo-ink:var(--ink);--mo-dim:var(--dim);--mo-line:var(--line);--mo-tint:var(--tint);--mo-hot:var(--red)}
+#rb{position:fixed;inset:0 0 auto;height:3px;z-index:50;pointer-events:none}
+.opt{--mo:#15171c;--mo-sw:#ffffff66;gap:4px 24px}.opt label{gap:10px}
+.find button.mo-busy{padding:0 16px}
+#st .in{display:grid;grid-template-columns:minmax(0,1fr) auto;padding-block:8px}#st .mo-type{min-height:32px;font-size:15px}#st .mo-type:not(.on)>b,#st .mo-type:not(.on)>span:first-of-type{display:none}#sx{grid-column:1/-1}#sx .mo-steps{max-width:520px;padding:2px 0 8px}#sx .mo-bar{margin-bottom:6px}#sx .mo-ind-bar{margin-bottom:6px}
+.tabs .mo-n{margin-left:4px;vertical-align:1px}
+.seg{display:flex;margin-top:12px;padding:3px;border-radius:9px;background:var(--tint)}.seg button{flex:1;min-height:40px;border-radius:7px;font-weight:600;font-size:14px;transition:color .2s}.seg [aria-pressed=true]{color:var(--on)}
+.ben .mo-acc{border:0;border-top:1px solid var(--line);margin-top:10px}.ben .mo-opt{min-height:42px;font-size:14px;line-height:1.4}.rad{border-top:1px solid var(--line);margin-top:10px;padding-top:6px}
+.tth{display:flex;align-items:flex-start;gap:8px}.tth h2{flex:1}.tth .mo-ic{margin:-4px -12px 0 0}.tth .mo-live{margin-top:9px}
+.win{touch-action:manipulation}.win>div:first-child{position:relative}.win .mo-wish{top:14px;right:14px}.win .lb{padding-right:44px}.win .wr{display:flex;align-items:center;gap:12px;margin-top:6px}.win .wr .w{margin:0}.win .mo-ring{--s:46px}
+.win .ld{padding:26px 28px;grid-column:1/-1}.win .ld i{display:block;height:16px;border-radius:5px;margin-bottom:14px;max-width:300px}.win .ld i:nth-child(2){height:52px}
+.ftl{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;margin-bottom:10px}.ftl .mo-sl{width:260px;max-width:100%;font-size:14px}.ftl .mo-sl input{height:34px}.fl{border-top:1px solid var(--line);margin-bottom:12px}.fl .mo-ms{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:2px 8px}.fl .mo-ms p{grid-column:1/-1}.fl .mo-ms label+label{margin:0}
+.shops .shp{display:flex;align-items:center;border:1px solid var(--line);border-radius:8px}.shops .shp a{border:0;padding-right:2px}.shops .shp:hover{border-color:var(--b)}.shops .shp .mo-ic{width:40px}.shops .shp svg{width:18px;height:18px}
+.rec .mo-ic{margin-right:-12px}.rec li.w{flex-wrap:wrap;gap:0 10px}.rec li.w .mo-stars{width:100%;margin:-10px 0 4px -5px}
+.wl li{position:relative}.wl h3 .mo-dot{margin-right:8px;vertical-align:2px}.wl .ac .mo-ic{margin:0 -6px;color:var(--dim)}.wl .ac .mo-ic[aria-pressed=true]{color:var(--red)}.wl .ac{align-items:center}.wl .mo-stars{margin:0 0 -8px -5px;height:40px;align-items:center}.wl .now .mo-pulse{margin:0 9px 3px 4px}.wl .mo-acc{border:0}.wl .mo-acc>summary{min-height:36px;font-weight:500;width:max-content;gap:8px}.wl .mo-acc>summary::after{width:10px;height:10px;background-size:10px 2px,2px 10px}.wl .mo-acc.up>summary::after{background-size:10px 2px,2px 0}
+.wl li.mo-skl{display:block}.wt{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:14px 0}.wt .wc{margin:0}
+.add .anl{font-size:13px;color:var(--dim)}.add .mo-step{display:flex;width:max-content;max-width:100%;margin-top:4px;color:var(--ink);font-size:16px}
+footer .mo-acc>summary{color:var(--ink);font-size:14px}footer .mo-acc p{padding-top:2px}
+@media(min-width:761px){.rel.mo-pages{display:grid;overflow:visible}.rel.mo-pages>*{width:auto}}@media(max-width:760px){.rel.mo-pages{gap:0}}
+@media(max-width:640px){#st .mo-type{font-size:14px}.win .mo-wish{top:10px;right:10px}.ftl .mo-sl{width:100%}.ftl .mo-dd{flex:1}}
+</style></head><body><div id="rb"></div>
 <header><div class="in"><h1>최저가 찾기</h1>
 <form class="find" id="f"><input id="q" maxlength="120" autocomplete="off" aria-label="상품 이름" placeholder="상품 이름 (예: 신라면 40개)"><button id="go">가격 비교</button></form>
-<div class="opt"><label><input type="checkbox" id="abroad"> 해외 직구 포함</label><label><input type="checkbox" id="used"> 중고, 리퍼 포함</label></div></div></header>
-<div id="st" role="status" hidden><div class="in"><span id="msg"></span><button id="stop" hidden>그만두기</button></div></div>
-<nav class="tabs" id="nv" aria-label="화면" hidden><div class="in"><button data-v="c">가격 비교</button><button data-v="w">지켜보는 상품 <span id="wn" class="num"></span></button></div></nav>
+<div class="opt"><label><input type="checkbox" role="switch" class="mo-sw" id="abroad"> 해외 직구 포함</label><label><input type="checkbox" role="switch" class="mo-sw" id="used"> 중고, 리퍼 포함</label></div></div></header>
+<div id="st" role="status" hidden><div class="in"><div class="mo-type" id="mt"><b aria-hidden="true">C</b><span><span class="mo-dots" aria-hidden="true"><i></i><i></i><i></i></span></span><span id="msg"></span></div><button id="stop" hidden>그만두기</button><div id="sx" aria-hidden="true"></div></div></div>
+<nav class="tabs" id="nv" aria-label="화면" hidden><div class="in mo-tab"><button data-v="c">가격 비교</button><button data-v="w">지켜보는 상품 <span id="wn" class="num"></span><span id="wb"></span></button></div></nav>
 <main class="in" id="mw" hidden><h2>지켜보는 상품</h2><p class="dim" id="wi"></p>
 <form class="wa" id="wf"><input id="wq" maxlength="80" autocomplete="off" aria-label="지켜볼 상품" placeholder="상품 이름과 용량, 개수 (예: 신라면 120g 40개)"><button>추가</button></form>
-<div class="chips wc num" id="wc" role="group" aria-label="분류"></div>
+<div class="wt" id="wtl"><div class="chips wc num" id="wc" role="group" aria-label="보기"></div><span id="wo"></span></div><div id="wd"></div>
 <ul class="wl num" id="wl"></ul></main>
 <main class="in" id="mc">
 <aside>
-<section class="ben" aria-labelledby="bh"><h3 id="bh">계산에 넣을 혜택</h3>
-<div class="chk"><label><input type="checkbox" id="ic" checked> 쿠폰</label><label><input type="checkbox" id="ik" checked> 카드 할인</label><label><input type="checkbox" id="im" checked> 멤버십 할인</label><label><input type="checkbox" id="if"> 첫 구매, 신규 가입</label></div>
-<p id="mh" class="dim"></p><details id="own"><summary id="ms">가진 카드와 멤버십</summary><div class="chips" id="chips"></div></details></section>
+<section class="ben" aria-labelledby="bh"><h3 id="bh">계산에 넣을 혜택</h3><div class="seg mo-seg" id="bs" role="group" aria-label="혜택 한 번에 고르기"><button data-b="1">혜택 모두</button><button data-b="0">조건 없이</button></div>
+<div class="chk"><label><input type="checkbox" class="mo-ck" id="ic" checked> 쿠폰</label><label><input type="checkbox" class="mo-ck" id="ik" checked> 카드 할인</label><label><input type="checkbox" class="mo-ck" id="im" checked> 멤버십 할인</label><label><input type="checkbox" class="mo-ck" id="if"> 첫 구매, 신규 가입</label></div>
+<div class="rad" role="radiogroup" aria-label="카드와 멤버십 기준"><label class="mo-opt"><input type="radio" class="mo-rd" name="own" id="ra"><span>모든 카드와 멤버십이 있다고 보기</span></label><label class="mo-opt"><input type="radio" class="mo-rd" name="own" id="ro"><span>가진 것만 계산하기</span></label></div><p id="mh" class="dim"></p><details id="own" class="mo-acc"><summary id="ms">가진 카드와 멤버십</summary><div class="chips" id="chips"></div></details></section>
+<section class="recs" id="ws" hidden><div class="hd" style="margin:0"><h3>찜한 상품</h3></div><ul class="rec num" id="wsl"></ul></section>
 <section class="recs"><h3>최근 찾은 상품</h3><ul class="rec" id="rec"></ul></section>
 </aside>
 <div class="main">
 <section id="tt"></section>
 <section class="win" id="win"></section>
-<section><div class="hd"><h3>쇼핑몰별 결제 금액</h3><span id="cnt" class="dim"></span></div><div class="th" aria-hidden="true"><span></span><span>쇼핑몰</span><span>판매가</span><span>할인</span><span>배송비</span><span>결제 금액</span></div><ol class="of num" id="of"></ol><div class="two"><button class="more" id="more">이 모델 더 찾기</button><button class="more" id="wt" hidden>이 가격 지켜보기</button><button class="more" id="re">처음부터 새로 찾기</button></div></section>
-<section id="ss"><div class="hd"><h3>연관 상품</h3></div><div class="rel num" id="sim"></div><p class="dim" id="sw">연관 상품을 찾고 있습니다.</p><button class="more" id="sf" style="margin-top:0">연관 상품 찾기</button></section>
+<section><div class="hd"><h3>쇼핑몰별 결제 금액</h3><span id="cnt" class="dim"></span></div><div id="fw"><div class="ftl"><span id="fo"></span><span id="fs"></span></div><details class="mo-acc fl" id="fl"><summary>쇼핑몰 골라 보기</summary><div id="fm"></div></details></div><div class="th" aria-hidden="true"><span></span><span>쇼핑몰</span><span>판매가</span><span>할인</span><span>배송비</span><span>결제 금액</span></div><ol class="of num" id="of"></ol><div class="two"><button class="more" id="more">이 모델 더 찾기</button><button class="more" id="wt" hidden>이 가격 지켜보기</button><button class="more" id="re">처음부터 새로 찾기</button></div></section>
+<section id="ss"><div class="hd"><h3>연관 상품</h3></div><div class="rel num mo-pages" id="sim"></div><p class="dim" id="sw">연관 상품을 찾고 있습니다.</p><button class="more" id="sf" style="margin-top:0">연관 상품 찾기</button></section>
 <section id="cs"><div class="hd"><h3>순위에서 뺀 가격</h3></div><ul class="of num" id="co"></ul></section>
 <section><div class="hd"><h3>쇼핑몰에서 직접 확인</h3></div><div class="shops" id="shops"></div></section>
 <section id="ps"><h3>쇼핑몰 화면에서 가격 읽기</h3><p class="dim">쿠팡이나 네이버처럼 자동 검색에 잘 안 잡히는 곳은, 위 버튼으로 연 검색 결과를 복사해 붙여넣거나 캡처해서 올리세요. Claude가 가격을 읽어 비교에 넣습니다. 이름이나 주소는 빼고 넣으세요.</p>
 <form class="paste" id="pa"><textarea id="pt" aria-label="쇼핑몰 화면 내용" placeholder="쇼핑몰 검색 결과를 전체 선택해서 복사한 뒤 여기에 붙여넣기"></textarea><div><label class="pick" id="pl">캡처 이미지 고르기<input type="file" id="pf" accept="image/*" multiple></label><button id="pb">가격 읽기</button><span class="dim" id="pn"></span></div></form></section>
 <section><h3>확인한 가격 추가</h3><p class="dim">쇼핑몰에서 본 가격과 할인을 넣으면 순위에 함께 들어갑니다.</p>
-<form class="add" id="add"><label>쇼핑몰<input id="as" maxlength="30" required></label><label>판매가, 옵션 포함(원)<input id="ap" inputmode="numeric" required></label><label>배송비(원)<input id="ah" inputmode="numeric" placeholder="0"></label><label>묶음 수량(개)<input id="an" inputmode="numeric" placeholder="1"></label><label>전체 용량<input id="az" maxlength="20" placeholder="예: 1.5L, 104매"></label><label>쿠폰 할인(원)<input id="ac" inputmode="numeric" placeholder="0"></label><label>카드 할인(원)<input id="ak" inputmode="numeric" placeholder="0"></label><label>할인 카드 이름<input id="akn" maxlength="20" placeholder="예: 하나카드"></label><button>추가</button></form></section>
+<form class="add" id="add"><label>쇼핑몰<input id="as" maxlength="30" required></label><label>판매가, 옵션 포함(원)<input id="ap" inputmode="numeric" required></label><label>배송비(원)<input id="ah" inputmode="numeric" placeholder="0"></label><div class="anl">묶음 수량<input type="hidden" id="an"><div id="anb"></div></div><label>전체 용량<input id="az" maxlength="20" placeholder="예: 1.5L, 104매"></label><label>쿠폰 할인(원)<input id="ac" inputmode="numeric" placeholder="0"></label><label>카드 할인(원)<input id="ak" inputmode="numeric" placeholder="0"></label><label>할인 카드 이름<input id="akn" maxlength="20" placeholder="예: 하나카드"></label><button>추가</button></form></section>
 </div></main>
-<footer><div class="in"><p>가격은 웹 검색에 잡힌 시점의 값이라 지금 가격과 다를 수 있습니다. 출처 주소를 확인하지 못한 가격은 순위에서 빼고 따로 보여줍니다. 결제하기 전에 쇼핑몰에서 가격, 배송비, 판매자를 꼭 확인하세요.</p><p>쿠폰은 쇼핑몰마다 가장 큰 것 하나(함께 쓸 수 있다고 확인된 쿠폰은 합산)와 카드 하나를 적용해 계산하고, 적립금은 결제 금액에서 빼지 않습니다. 용량이나 개수가 다르면 100g, 100ml, 1매, 1개당 가격으로 순서를 정합니다. 로그인해야 보이는 개인 쿠폰과 앱 전용 할인은 찾지 못할 수 있습니다.</p><p>고른 카드와 멤버십, 최근 찾은 상품은 이 브라우저에만 저장됩니다. 지켜보는 상품은 이 페이지의 저장소에 저장되어 다른 기기에서도 보입니다.</p></div></footer>
-<script>{
+<footer><div class="in"><details class="mo-acc up" open><summary>결제하기 전에 확인하세요</summary><div><p>가격은 웹 검색에 잡힌 시점의 값이라 지금 가격과 다를 수 있습니다. 출처 주소를 확인하지 못한 가격은 순위에서 빼고 따로 보여줍니다. 결제하기 전에 쇼핑몰에서 가격, 배송비, 판매자를 꼭 확인하세요.</p></div></details><details class="mo-acc"><summary>결제 금액은 이렇게 계산합니다</summary><div><p>쿠폰은 쇼핑몰마다 가장 큰 것 하나(함께 쓸 수 있다고 확인된 쿠폰은 합산)와 카드 하나를 적용해 계산하고, 적립금은 결제 금액에서 빼지 않습니다. 용량이나 개수가 다르면 100g, 100ml, 1매, 1개당 가격으로 순서를 정합니다. 로그인해야 보이는 개인 쿠폰과 앱 전용 할인은 찾지 못할 수 있습니다.</p></div></details><details class="mo-acc"><summary>어디에 저장되나요</summary><div><p>고른 카드와 멤버십, 최근 찾은 상품, 찜과 별점, 자주 쓰는 쇼핑몰은 이 브라우저에만 저장됩니다. 지켜보는 상품은 이 페이지의 저장소에 저장되어 다른 기기에서도 보입니다.</p></div></details></div></footer>
+<script id="mo-js">
+/* UI 모션 36 + UI 요소 6: 동작. 화면을 다시 그려도(innerHTML) 이어지도록 앞 상태를 이름(key)으로 기억한다. */
+globalThis.M=(()=>{
+const still=matchMedia('(prefers-reduced-motion:reduce)'),mem=new Map(),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const was=(k,v)=>{const o=mem.has(k)?mem.get(k):undefined;mem.set(k,v);return o};
+const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.300C6.200 16.400 3.300 12.900 3.300 9.200A4.700 4.700 0 0 1 12 6.800a4.700 4.700 0 0 1 8.700 2.400c0 3.700-2.900 7.200-8.700 11.100z"/></svg>',
+MARK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500h12v17l-6-4.700-6 4.700z"/></svg>',
+STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.600l2.600 5.300 5.800.8-4.200 4.100 1 5.800-5.200-2.700-5.200 2.700 1-5.800L3.600 9.700l5.800-.8z"/></svg>',
+CHECK='<svg class="mo-chk" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="M7.500 12.500l3 3 6-6.500"/></svg>',
+SPIN='<svg class="mo-spin" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/></svg>',DOTS='<span class="mo-dots" aria-hidden="true"><i></i><i></i><i></i></span>';
+let lay;const layer=()=>{if(!lay?.isConnected){lay=document.createElement('div');lay.className='mo-lay';lay.setAttribute('aria-hidden','true');document.body.append(lay)}return lay};
+const mid=el=>{const r=el.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]};
+const fly=(css,html,frames,o)=>{const e=document.createElement('div');e.style.cssText=css;e.innerHTML=html;layer().append(e);e.animate(frames,{fill:'both',...o}).finished.catch(()=>{}).then(()=>e.remove())};
+const color=(el,v='--mo-hot')=>getComputedStyle(el).getPropertyValue(v)||'red';
+// 1, 4, 6: 켜질 때만 고리와 점이 퍼진다
+function pop(el,on=true){if(!el||still.matches)return;(el.querySelector('svg')||el).animate([{transform:'scale(.5)'},{transform:'scale(1.300)',offset:.5},{transform:'scale(1)'}],{duration:420,easing:'ease-out'});if(!on)return;
+  const[x,y]=mid(el),c=getComputedStyle(el).color;fly(`left:${x-20}px;top:${y-20}px;width:40px;height:40px;border-radius:50%;border:3px solid ${c};box-sizing:border-box`,'',[{transform:'scale(.2)',opacity:.9},{transform:'scale(1.200)',opacity:0}],{duration:450,easing:'ease-out'});
+  for(let i=0;i<7;i++){const a=i/7*6.283,d=26;fly(`left:${x-2.5}px;top:${y-2.5}px;width:5px;height:5px;border-radius:50%;background:${c}`,'',[{transform:`translate(${Math.cos(a)*10}px,${Math.sin(a)*10}px)`},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px) scale(0)`}],{duration:520,easing:'ease-out'})}}
+// 2: 누른 자리에 큰 하트
+function heart(x,y){const s=96;fly(`left:${x-s/2}px;top:${y-s/2}px;width:${s}px;height:${s}px;color:${color(document.body)};filter:drop-shadow(0 2px 8px #0006)`,HEART.replace('<svg','<svg style="width:100%;height:100%;fill:currentColor;stroke:#fff;stroke-width:1.2"'),still.matches?[{opacity:1},{opacity:0}]:[{transform:'scale(0) rotate(-12deg)',opacity:0},{transform:'scale(1.150) rotate(-6deg)',opacity:1,offset:.3},{transform:'scale(1) rotate(-6deg)',opacity:1,offset:.7},{transform:'translateY(-40px) scale(.9)',opacity:0}],{duration:850,easing:'ease-out'})}
+/** 2: root 안의 sel 을 빠르게 두 번 누르면 fn(요소, x, y). data-twice 를 붙인 링크만 끼어들고, 그때 한 번 누름은 0.3초 뒤에 연다 */
+function twice(root,sel,fn){let t=0,px=0,py=0,wait=0,pass=0;root.addEventListener('click',e=>{
+  if(pass||!e.detail||e.metaKey||e.ctrlKey||e.shiftKey)return;const z=e.target.closest(sel);if(!z||e.target.closest('button,input,select,textarea,label,summary'))return;const a=e.target.closest('a[href]');if(a&&!a.hasAttribute('data-twice'))return;
+  const now=performance.now(),two=now-t<320&&Math.hypot(e.clientX-px,e.clientY-py)<30;t=two?0:now;px=e.clientX;py=e.clientY;
+  if(a)e.preventDefault();clearTimeout(wait);if(two){getSelection()?.removeAllRanges();heart(e.clientX,e.clientY);fn(z,e.clientX,e.clientY)}else if(a)wait=setTimeout(()=>{pass=1;a.click();pass=0},310)},true)}
+// 3
+function confetti(){if(still.matches)return;const c=document.createElement('canvas'),w=c.width=innerWidth,h=c.height=innerHeight,g=c.getContext('2d'),C=['#e5383b','#f2a900','#2a9d8f','#3a6ff0','#b5179e'];layer().append(c);
+  const P=Array.from({length:110},(_,i)=>({x:i%2?w*.1:w*.9,y:h*.62,u:(i%2?1:-1)*(2+Math.random()*9)*Math.min(1,w/700+.35),v:-8-Math.random()*11,r:Math.random()*6,s:5+Math.random()*6,c:C[i%5]}));let n=0,l=0;
+  const go=t=>{const k=Math.min(2.5,l?(t-l)/16.7:1);l=t;n+=k;g.clearRect(0,0,w,h);g.globalAlpha=Math.max(0,Math.min(1,(150-n)/40));for(const p of P){p.v+=.32*k;p.u*=.985**k;p.x+=p.u*k;p.y+=p.v*k;p.r+=.18*k;g.save();g.translate(p.x,p.y);g.rotate(p.r);g.fillStyle=p.c;g.fillRect(-p.s/2,-p.s/3,p.s,p.s*.66*Math.cos(p.r*1.7));g.restore()}n<150?requestAnimationFrame(go):c.remove()};requestAnimationFrame(go)}
+// 7, 8, 15
+let box,off=0,fin=null;
+function tell(html,cls,ms,done){if(!box?.isConnected){box=document.createElement('div');box.className='mo-tell';box.setAttribute('role','status');document.body.append(box)}
+  const f=fin;fin=null;f?.();clearTimeout(off);box.innerHTML=`<div class="${cls}">${html}</div>`;const e=box.firstChild;fin=done||null;
+  if(!still.matches)e.animate([{transform:'translateY(24px) scale(.96)',opacity:0},{transform:'none',opacity:1}],{duration:260,easing:'cubic-bezier(.2,1.200,.4,1)'});
+  const bye=()=>{clearTimeout(off);const f=fin;fin=null;f?.();if(!e.isConnected)return;if(still.matches)return e.remove();e.animate([{opacity:1},{transform:'translateY(16px)',opacity:0}],{duration:180,fill:'both'}).finished.catch(()=>{}).then(()=>e.remove())};
+  let left=ms,at=Date.now(),bar=e.querySelector(':scope>i')?.animate([{transform:'none'},{transform:'scaleX(0)'}],{duration:ms,fill:'both'});off=setTimeout(bye,ms);
+  // 읽거나 누르려는 동안에는 사라지지 않는다
+  const hold=()=>{clearTimeout(off);left-=Date.now()-at;bar?.pause()},free=()=>{clearTimeout(off);at=Date.now();bar?.play();off=setTimeout(bye,Math.max(800,left))};
+  e.addEventListener('mouseenter',hold);e.addEventListener('mouseleave',free);e.addEventListener('focusin',hold);e.addEventListener('focusout',free);return{e,bye}}
+const toast=(t,o={})=>{tell(`${o.ok?CHECK:o.busy?SPIN:''}<span>${esc(t)}</span>`,'to',o.ms||Math.max(2200,Math.min(6500,1200+String(t).length*75)))};
+/** 되돌리기를 누르면 undo, 그냥 사라지면 done */
+function snack(t,undo,done,label='되돌리기'){let used=0;const r=tell(`<span>${esc(t)}</span><button type="button">${esc(label)}</button><i></i>`,'sn',6000,()=>{if(!used)done?.()});r.e.querySelector('button').onclick=()=>{used=1;undo();r.bye()}}
+addEventListener('pagehide',()=>{const f=fin;fin=null;f?.()});
+// 12
+function shake(el){if(!el)return;if(el.matches('input,textarea')){el.setAttribute('aria-invalid','true');el.addEventListener('input',()=>el.removeAttribute('aria-invalid'),{once:true})}navigator.vibrate?.(40);if(!still.matches)el.animate([0,-8,7,-6,4,-2,0].map(x=>({transform:`translateX(${x}px)`})),{duration:380,easing:'ease-out'})}
+// 5: 별점 html 과 누르기
+const stars=(id,n,label)=>`<span class="mo-stars" role="group" aria-label="${esc(label)}" data-stars="${esc(id)}">${[1,2,3,4,5].map(i=>`<button type="button" data-n="${i}" class="${i<=n?'on':''}" aria-label="${i}점" aria-pressed="${i===n}">${STAR}</button>`).join('')}</span>`;
+const onStars=(root,fn)=>root.addEventListener('click',e=>{const b=e.target.closest('[data-stars] button');if(!b)return;const s=b.parentNode,id=s.dataset.stars,n=b.getAttribute('aria-pressed')==='true'?0:+b.dataset.n;fn(id,n);
+  const now=s.isConnected?s:root.querySelector(`[data-stars="${CSS.escape(id)}"]`);[...now?.children||[]].forEach((x,i)=>{x.classList.toggle('on',i<n);x.setAttribute('aria-pressed',String(i+1===n));if(i<n&&!still.matches)x.firstChild.animate([{transform:'scale(.4) rotate(-30deg)'},{transform:'scale(1.300)',offset:.6},{transform:'none'}],{duration:340,delay:i*55,fill:'backwards'})})});
+// 18: 스테퍼. 값이 바뀌면 fn(id, 값)
+const stepper=(id,v,min,max,unit='',label='')=>`<span class="mo-step" role="group" aria-label="${esc(label)}" data-stepper="${esc(id)}" data-v="${v}" data-min="${min}" data-max="${max}" data-u="${esc(unit)}"><button type="button" data-by="-1" aria-label="줄이기"${v<=min?' disabled':''}>−</button><b aria-live="polite">${v}${esc(unit)}</b><button type="button" data-by="1" aria-label="늘리기"${v>=max?' disabled':''}>+</button></span>`;
+const onStep=(root,fn)=>root.addEventListener('click',e=>{const b=e.target.closest('[data-stepper] button');if(!b)return;const s=b.parentNode,d=s.dataset,v=Math.max(+d.min,Math.min(+d.max,+d.v+ +b.dataset.by));if(v===+d.v)return;d.v=v;roll(s.querySelector('b'),v+d.u);s.children[0].disabled=v<=+d.min;s.children[2].disabled=v>=+d.max;fn(d.stepper,v)});
+// 19, 20: box 에 mo-seg 나 mo-tab 을 붙이고 고른 칸(sel) 아래로 표시를 옮긴다
+function slide(el,sel,key){if(!el)return;const c=el.querySelector(sel);let i=el.querySelector(':scope>.mo-ind');if(!c){i?.remove();mem.delete(key);return}
+  if(!i){i=document.createElement('span');i.className='mo-ind';i.setAttribute('aria-hidden','true');el.append(i)}
+  const n=[c.offsetLeft,c.offsetTop,c.offsetWidth,c.offsetHeight];if(!n[2])return;const o=was(key,n),tab=el.classList.contains('mo-tab'),f=([x,y,w])=>({transform:`translate(${x}px,${tab?0:y}px)`,width:w+'px'});
+  Object.assign(i.style,f(n),{height:n[3]+'px'});if(o&&o.join()!==n.join()&&!still.matches)i.animate([f(o),f(n)],{duration:300,easing:'cubic-bezier(.3,1.250,.5,1)'})}
+// 21
+function pages(el,label='쪽'){if(!el)return;let p=el.nextElementSibling;if(!p?.matches('.mo-pg')){p=document.createElement('nav');p.className='mo-pg';p.setAttribute('aria-label',label);el.after(p)}
+  const at=()=>Math.round(el.scrollLeft/(el.clientWidth||1)),set=()=>{const n=el.children.length,go=el.scrollWidth>el.clientWidth+4;p.hidden=!go||n<2;p.style.display=p.hidden?'none':'';if(p.children.length!==n)p.innerHTML=[...el.children].map((_,i)=>`<button type="button" aria-label="${i+1}${label}"><i></i></button>`).join('');const k=at();[...p.children].forEach((b,i)=>b.setAttribute('aria-current',String(i===k)))};
+  p.onclick=e=>{const b=e.target.closest('button');if(b)el.scrollTo({left:[...p.children].indexOf(b)*el.clientWidth,behavior:still.matches?'auto':'smooth'})};
+  if(!el.dataset.pg){el.dataset.pg=1;let r=0;el.addEventListener('scroll',()=>{cancelAnimationFrame(r);r=requestAnimationFrame(set)},{passive:true});new ResizeObserver(set).observe(el)}set()}
+// 22: el 이 스크롤되는 칸(없으면 화면 전체), host 앞에 표시를 넣는다
+function pull(host,go,o={}){const el=o.el,B=document.createElement('div'),MIN=60;B.className='mo-ptr';B.innerHTML='<span><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8.500"/></svg><b role="status"></b></span>';host.before(B);const T=B.querySelector('b'),src=el||window,top=()=>el?el.scrollTop<=0:scrollY<=0;let y0=null,x0=0,h=0,m=0,busy=0;
+  (el||document.documentElement).style.overscrollBehaviorY='contain';const set=v=>{h=v;B.style.height=v+'px';B.style.setProperty('--p',Math.min(1,v/MIN))},lab=t=>{if(T.textContent!==t)T.textContent=t};
+  src.addEventListener('touchstart',e=>{m=0;const t=e.touches[0];y0=!busy&&e.touches.length===1&&top()&&(!o.when||o.when(e))?t.clientY:null;x0=t.clientX},{passive:true});
+  src.addEventListener('touchmove',e=>{if(y0===null)return;const t=e.touches[0],dy=t.clientY-y0,dx=t.clientX-x0;if(!m){if(e.touches.length>1||dy<=0||Math.abs(dx)>dy||!e.cancelable){y0=null;return}m=1;B.classList.remove('back')}if(e.cancelable)e.preventDefault();set(Math.max(0,Math.min(110,dy*.5)));lab(h>=MIN?'놓으면 새로고침':'당겨서 새로고침')},{passive:false});
+  const end=async e=>{if(!m||y0===null)return;y0=null;m=0;B.classList.add('back');if(e.type==='touchcancel'||h<MIN){set(0);lab('');return}busy=1;set(MIN);B.classList.add('on');lab(o.text||'새로고침하는 중');try{await Promise.all([go(),new Promise(f=>setTimeout(f,600))])}catch{}finally{busy=0;B.classList.remove('on');set(0);lab('')}};
+  src.addEventListener('touchend',end);src.addEventListener('touchcancel',end)}
+// 23: 목록은 모두 그려 두고 step 개씩 보여 준다. 다시 그려도 key 가 같으면 보던 만큼 유지한다
+const seen=new Map(),ios=new WeakMap();
+function more(list,key,step,root){if(!list)return;ios.get(list)?.disconnect();if(list.nextElementSibling?.matches('.mo-end'))list.nextElementSibling.remove();const K=[...list.children];let n=Math.max(step,seen.get(key)||0);K.forEach((c,i)=>c.hidden=i>=n);if(n>=K.length)return;
+  const z=document.createElement('div');z.className='mo-end';z.innerHTML=SPIN+'<span class="mo-sr">더 불러오는 중</span>';list.after(z);let t=0;
+  const add=()=>{t=0;if(!z.isConnected)return;const a=K.slice(n,n+step);n+=step;seen.set(key,n);a.forEach((c,i)=>{c.hidden=false;if(!still.matches)c.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:260,delay:Math.min(i,6)*35,fill:'backwards',easing:'ease-out'})});if(n>=K.length){io.disconnect();z.remove()}else{io.unobserve(z);io.observe(z)}};
+  const io=new IntersectionObserver(E=>{if(E.some(e=>e.isIntersecting)&&!t)t=setTimeout(add,280)},{root:root||null,rootMargin:'0px 0px 80px'});io.observe(z);ios.set(list,io)}
+// 24
+function read(host,el){const b=document.createElement('i');b.className='mo-read';host.append(b);let r=0;const f=()=>{r=0;const s=el||document.scrollingElement,m=s.scrollHeight-s.clientHeight;b.style.transform=`scaleX(${m>40?Math.min(1,s.scrollTop/m):0})`},g=()=>{r||=requestAnimationFrame(f)};(el||window).addEventListener('scroll',g,{passive:true});addEventListener('resize',g);return g}
+// 25, 27, 28: html. key 로 앞 값을 기억해 거기서부터 움직인다
+const from=(k,v)=>{const o=was(k,v);return o===undefined?0:o};
+const bar=(key,p,label)=>{p=Math.max(0,Math.min(100,p));return`<span class="mo-bar" role="progressbar" aria-label="${esc(label)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(p)}"><i style="--a:${from(key,p)}%;--b:${p}%"></i></span>`};
+const ring=(key,p,html,label)=>{p=Math.max(0,Math.min(100,p));return`<span class="mo-ring" role="img" aria-label="${esc(label)}"><svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="15.915"/><circle cx="19" cy="19" r="15.915" style="--a:${from(key,p)};--b:${p}"${p<=0?' opacity="0"':''}/></svg>${html}</span>`};
+const steps=(L,i)=>`<ol class="mo-steps">${L.map((t,k)=>`<li class="${k<i?'ok':k===i?'cur':''}"${k===i?' aria-current="step"':''}>${esc(t)}</li>`).join('')}</ol>`;
+// 29
+function roll(el,to){if(!el)return;to=String(to);const old=el.dataset.roll??el.textContent;el.dataset.roll=to;if(old===to&&!el._r)return;clearTimeout(el._r);el._r=0;if(still.matches||!/\d/.test(to)||!el.getClientRects().length){el.textContent=to;return}
+  const a=old.replace(/\D/g,''),D=to.replace(/\D/g,'').length;let k=0;el.innerHTML=`<span class="mo-sr">${esc(to)}</span><span class="mo-roll" aria-hidden="true">${[...to].map(c=>{if(!/\d/.test(c))return`<i>${esc(c)}</i>`;const p=+(a[a.length-D+k++]??0),n=+c,s=p<=n?Array.from({length:n-p+1},(_,j)=>p+j):Array.from({length:10-p+n+1},(_,j)=>(p+j)%10);return`<i data-n="${s.length-1}">${s.join('<br>')}</i>`}).join('')}</span>`;
+  el.querySelectorAll('[data-n]').forEach((i,j)=>{if(+i.dataset.n)i.animate([{transform:'none'},{transform:`translateY(-${i.dataset.n*1.2}em)`}],{duration:480+j*45,easing:'cubic-bezier(.2,.8,.2,1)',fill:'forwards'})});el._r=setTimeout(()=>{el._r=0;el.textContent=to},620+D*45)}
+/** 다시 그린 칸의 숫자를 key 로 기억한 앞 값에서 굴린다 */
+const rollFrom=(el,key,first=true)=>{if(!el)return;const t=el._r?el.dataset.roll:el.textContent,o=was('r:'+key,t);if(o!==undefined&&o!==t){el.dataset.roll=o;roll(el,t)}else if(o===undefined&&first&&/\d/.test(t)){el.dataset.roll=t.replace(/\d/g,'0');roll(el,t)}};
+// 30
+function busy(b,on,text){if(!b)return;if(on){b._t??=b.innerHTML;b.disabled=true;b.setAttribute('aria-busy','true');b.classList.add('mo-busy');b.innerHTML=SPIN+`<span>${esc(text||b.textContent)}</span>`}else if(b._t!==undefined){b.innerHTML=b._t;b._t=undefined;b.disabled=false;b.removeAttribute('aria-busy');b.classList.remove('mo-busy')}}
+// 33, 36
+const skel=(n=3)=>Array.from({length:n},(_,i)=>`<div class="mo-sk" aria-hidden="true"><i style="width:${[86,72,80,64][i%4]}%"></i><i style="width:${[48,58,40,52][i%4]}%"></i></div>`).join('');
+const typing=(t,who='C')=>`<div class="mo-type"><b aria-hidden="true">${esc(who)}</b><span>${DOTS}</span><span>${esc(t)}</span></div>`;
+// 37: <details class="mo-acc"><summary>제목</summary><div>내용</div></details>. 문서에 한 번만 듣는다
+document.addEventListener('click',e=>{const s=e.target.closest?.('.mo-acc>summary');if(!s||e.target.closest('a,button,input'))return;const d=s.parentNode;e.preventDefault();const up=!(d.open&&d.classList.contains('up')),h0=d.offsetHeight;d._a?.cancel();if(up)d.open=true;d.classList.toggle('up',up);const h1=up?d.offsetHeight:s.offsetHeight+1;
+  if(still.matches){d.open=up;return}d._a=d.animate([{height:h0+'px'},{height:h1+'px'}],{duration:Math.min(420,180+Math.abs(h1-h0)*.5),easing:'cubic-bezier(.2,.8,.2,1)'});d._a.onfinish=()=>{d.open=up}});
+const acc=(t,html,open)=>`<details class="mo-acc${open?' up':''}"${open?' open':''}><summary>${esc(t)}</summary><div>${html}</div></details>`;
+// 38: 여러 개 고르기. fn(id, 고른 값들)
+const count=n=>n?n+'개 선택':'선택 안 함';
+const multi=(id,label,opts,on)=>`<fieldset class="mo-ms" data-multi="${esc(id)}"><p><span>${esc(label)}</span><b aria-live="polite">${count(opts.filter(([v])=>on.includes(v)).length)}</b></p>${opts.map(([v,t],i)=>`<label><input type="checkbox" class="mo-ck" id="ms-${esc(id)}-${i}" value="${esc(v)}"${on.includes(v)?' checked':''}><span>${esc(t)}</span></label>`).join('')}</fieldset>`;
+const onMulti=(root,fn)=>root.addEventListener('change',e=>{const f=e.target.closest('[data-multi]');if(!f)return;const v=[...f.querySelectorAll(':checked')].map(x=>x.value);roll(f.querySelector('p b'),count(v.length));fn(f.dataset.multi,v)});
+// 41: 슬라이더. unit 이 함수면 값을 글로 바꾼다. fn(id, 값, 손을 뗐는지)
+const units={};const slider=(id,label,v,min,max,step=1,unit='')=>{units[id]=unit;const t=typeof unit==='function'?unit(+v):v+unit;return`<label class="mo-sl"><span><span>${esc(label)}</span><b>${esc(t)}</b></span><input type="range" class="mo-rg" id="sl-${esc(id)}" data-slider="${esc(id)}" min="${min}" max="${max}" step="${step}" value="${v}" aria-valuetext="${esc(t)}" style="--p:${(v-min)/((max-min)||1)*100}%"></label>`};
+const onSlider=(root,fn)=>{for(const k of ['input','change'])root.addEventListener(k,e=>{const r=e.target;if(!r.matches?.('[data-slider]'))return;const v=+r.value,u=units[r.dataset.slider],t=typeof u==='function'?u(v):v+u;r.style.setProperty('--p',(v-r.min)/((r.max-r.min)||1)*100+'%');r.setAttribute('aria-valuetext',t);r.closest('.mo-sl').querySelector('b').textContent=t;fn(r.dataset.slider,v,k==='change')})};
+// 42: 드롭다운. 화살표, Enter, Esc 로도 쓴다. fn(id, 값)
+const drop=(id,label,opts,v)=>`<span class="mo-dd" data-drop="${esc(id)}"><button type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="${esc(label)}: ${esc(opts.find(o=>o[0]===v)?.[1]||'')}">${esc((opts.find(o=>o[0]===v)||opts[0])[1])}</button><ul role="listbox" aria-label="${esc(label)}" hidden>${opts.map(o=>`<li role="option" data-val="${esc(o[0])}" aria-selected="${o[0]===v}">${esc(o[1])}</li>`).join('')}</ul></span>`;
+const shut=d=>{d.querySelector('ul').hidden=true;d.querySelector('button').setAttribute('aria-expanded','false')};
+document.addEventListener('pointerdown',e=>{for(const b of document.querySelectorAll('.mo-dd>[aria-expanded=true]'))if(!b.parentNode.contains(e.target))shut(b.parentNode)});
+function onDrop(root,fn){const mark=(u,i)=>{const L=[...u.children];L.forEach((l,k)=>l.classList.toggle('at',k===i));L[i]?.scrollIntoView({block:'nearest'})},take=(d,l)=>{const v=l.dataset.val,b=d.querySelector('button');for(const x of d.querySelectorAll('li'))x.setAttribute('aria-selected',String(x===l));b.textContent=l.textContent;b.setAttribute('aria-label',d.querySelector('ul').getAttribute('aria-label')+': '+l.textContent);shut(d);b.focus({preventScroll:true});fn(d.dataset.drop,v)};
+  const open=d=>{const u=d.querySelector('ul'),b=d.querySelector('button');u.classList.remove('top');u.hidden=false;b.setAttribute('aria-expanded','true');if(u.getBoundingClientRect().bottom>innerHeight-8&&b.getBoundingClientRect().top>u.offsetHeight+70)u.classList.add('top');mark(u,[...u.children].findIndex(l=>l.getAttribute('aria-selected')==='true'))};
+  root.addEventListener('click',e=>{const d=e.target.closest('.mo-dd');if(!d)return;const l=e.target.closest('li');if(l)take(d,l);else if(e.target.closest('button'))d.querySelector('ul').hidden?open(d):shut(d)});
+  root.addEventListener('keydown',e=>{const d=e.target.closest('.mo-dd');if(!d)return;const u=d.querySelector('ul'),n=u.children.length,i=[...u.children].findIndex(l=>l.classList.contains('at'));if(e.key==='Escape'&&!u.hidden){e.preventDefault();e.stopPropagation();shut(d)}else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(u.hidden)open(d);else mark(u,(i+(e.key==='ArrowDown'?1:n-1))%n)}else if((e.key==='Enter'||e.key===' ')&&!u.hidden&&i>=0){e.preventDefault();take(d,u.children[i])}else if(e.key==='Tab'&&!u.hidden)shut(d)})}
+return{esc,still,HEART,MARK,STAR,CHECK,SPIN,DOTS,pop,heart,twice,confetti,toast,snack,shake,stars,onStars,stepper,onStep,slide,pages,pull,more,read,bar,ring,steps,roll,rollFrom,busy,skel,typing,acc,multi,onMulti,slider,onSlider,drop,onDrop};
+})();
+</script><script>{
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const get=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const won=n=>Math.round(n).toLocaleString('ko-KR'),num=s=>{const n=parseInt(String(s).replace(/[^\d]/g,''),10);return Number.isFinite(n)?n:0};
@@ -148,8 +396,9 @@ const ALIAS={국민:/국민|KB/i,농협:/농협|NH/i,BC:/BC|비씨/i,와우:/와
 let mine=Object.assign({c:1,k:1,m:1,own:[]},get('pf.mine',{}));
 let cur=get('pf.cur',null)||DEMO,imgs=[],caps=null,rec=get('pf.rec',[]),ctl=null,tick=0,seek=null,hist=get('pf.hist',[]);
 const FIRST=/첫\s*(구매|주문|결제)|신규|최초/,ANY=/모든\s*카드|전\s*카드|전체\s*카드|카드사\s*무관/;
-const has=d=>d.k==='coupon'||!mine.own.length||(d.k==='card'&&ANY.test(d.n))||mine.own.some(x=>(CARDS.includes(x)?'card':'member')===d.k&&(ALIAS[x]||new RegExp(x)).test(d.n));
-const sig=()=>[mine.c,mine.k,mine.m,mine.f||0,mine.a||0,mine.u||0,...[...mine.own].sort()].join();
+const all_=()=>mine.mode==='all'||!mine.own.length;
+const has=d=>d.k==='coupon'||all_()||(d.k==='card'&&ANY.test(d.n))||mine.own.some(x=>(CARDS.includes(x)?'card':'member')===d.k&&(ALIAS[x]||new RegExp(x)).test(d.n));
+const sig=()=>[mine.c,mine.k,mine.m,mine.f||0,mine.a||0,mine.u||0,...all_()?[]:[...mine.own].sort()].join();
 const val=(d,b)=>d.min&&b<d.min?0:Math.min(b,Math.floor(d.r?Math.min(b*d.r/100,d.max||1/0):d.a||0));
 // 결제 금액: (판매가+옵션) - 쿠폰 - 멤버십 - 카드 한 장 + 배송비
 const pay=(o,plain)=>{
@@ -180,14 +429,27 @@ const href=o=>o.v===2&&/^https:\/\//.test(o.u||'')?o.u:shop(o.s,mname(o.g))||sho
 const link=o=>{const u=o.m?'':href(o);return u?`<a href="${esc(u)}">${esc(o.s)}</a>`:`<b>${esc(o.s)}</b>`};
 const fix=c=>{c.models=c.models?.length?c.models:[{n:c.q}];c.sel=c.models[c.sel]?c.sel:0;c.sim=c.sim||[];for(const o of c.offers){o.g=o.g||0;o.v=o.v??2;o.kd=o.kd||'new'}return c};
 const rank=g=>{const all=cur.offers.filter(o=>o.g===g),sure=all.some(o=>o.v&&o.kd==='new'),L=mdl(g)?.list||0;
-  const kind=o=>o.c?o.c:o.kd==='abroad'&&!mine.a?'해외 직구':o.kd==='used'&&!mine.u?'중고, 리퍼, 반품':!o.v&&sure?'출처 확인 안 됨':'';
+  const kind=o=>o.c?o.c:cur.hide?.includes(o.s)?'내가 뺀 쇼핑몰':o.kd==='abroad'&&!mine.a?'해외 직구':o.kd==='used'&&!mine.u?'중고, 리퍼, 반품':!o.v&&sure?'출처 확인 안 됨':'';
   const base=all.filter(o=>!kind(o)),B0=basis(base),k0=o=>total(o)/B0.q(o),V=base.filter(o=>B0.k!=='z'||o.z).map(k0).sort((a,b)=>a-b),mid=V.length>3?V[V.length>>1]:0;
   const why=o=>kind(o)||(o.m?'':B0.k==='z'&&!o.z?'용량을 몰라 단위 가격 비교 불가':B0.k!=='z'&&o.kd==='new'&&L&&o.p/(o.n||1)<L*.45?'공식가보다 크게 낮아 정품인지 확인 필요':mid&&k0(o)>mid*3?'다른 곳보다 지나치게 비쌈, 구성 확인 필요':mid&&o.kd==='new'&&k0(o)<mid*.35?'다른 곳보다 지나치게 쌈, 구성 확인 필요':'');
   const ok=[],no=[];for(const o of all){o.why=why(o);(o.why||B0.k==='z'&&!o.z?no:ok).push(o)}
   const B=basis(ok),key=o=>total(o)/B.q(o),by=(a,b)=>key(a)-key(b);return{ok:ok.sort(by),no:no.sort((a,b)=>total(a)-total(b)),B,key}};
 
+// 이 브라우저에 남기는 것: 자주 쓰는 쇼핑몰, 찜, 사고 싶은 정도, 지난번에 본 가격
+let like=get('pf.like',[]),wish=get('pf.wish',[]),want=get('pf.want',{}),seen=get('pf.seen',null),fresh={},lim=100,osort='pay',wsort='add',fnd=null,pg=null;
+const K1={},once=(id,k,f)=>{if(K1[id]!==k){K1[id]=k;$(id).innerHTML=f()}};
+const liked=s=>like.some(n=>flat(s).includes(flat(n))||SHOPS.find(x=>x[0]===n)?.[2]?.test(s)),isWish=q=>wish.some(x=>x.k===flat(q));
+const wishB=(q,cls)=>`<button type="button" class="mo-ic ${cls||''}" data-w="${esc(q)}" aria-pressed="${isWish(q)}" aria-label="${esc(q)} 찜">${M.HEART}</button>`;
+const refocus=(root,sel)=>{const e=$(root).querySelector(sel);e?.focus({preventScroll:true});return e};
+function setWish(q,on,x){const k=flat(q),i=wish.findIndex(y=>y.k===k),old=wish[i];if(on===(i>=0))return;wish=on?[{k,q,...x},...wish].slice(0,50):wish.filter(y=>y.k!==k);put('pf.wish',wish);drawW();draw();
+  if(on)M.toast('찜한 상품에 넣었습니다',{ok:1});else M.snack('찜한 상품에서 뺐습니다',()=>{wish.splice(i,0,old);put('pf.wish',wish);drawW();draw()})}
+const now_=()=>{const x=wname(),r=rank(cur.sel),lo=r.ok[0];return{q:x.q,s:cur.q,m:mdl(cur.sel).n,p:lo?Math.round(r.key(lo)):0,u:r.B.lb,at:lo?.s||''}};
+// 지난번에 본 뒤 가격이 바뀐 상품을 찾는다
+const nowW=w=>{const lo=news(W.price[w.id])[0];return lo?plain(lo):0};
+function scan(){if(!W.ready)return 0;const L=W.list.map(w=>[w.id,nowW(w)]).filter(x=>x[1]),first=!seen;if(!L.length)return 0;seen=seen||{};let n=0;
+  for(const[id,p]of L){const o=seen[id];if(first||!o){seen[id]=p;continue}if(o===p)continue;if(W.view==='w'){fresh[id]=1;seen[id]=p}else if(p<o)n++}put('pf.seen',seen);return n}
 // 지켜보는 상품: 목록은 watch, 예약 작업이 갱신하는 가격은 prices, 마지막 실행 기록은 jobs/auto에 둔다
-const W={db:null,list:[],price:{},job:null,ready:0,touched:0,rm:'',cat:''},MAXW=30;
+const W={db:null,list:[],price:{},job:null,ready:0,touched:0,cat:'',gone:new Set()},MAXW=30;
 const wname=()=>{const g=cur.sel,m=mdl(g),{ok}=rank(g),lo=ok[0],B=rank(g).B,a=flat(cur.q),b=flat(m.n);
   let q=b.includes(a)?m.n:a.includes(b)?cur.q:cur.q+' '+m.n;if(lo&&B.k==='n')q=q.replace(/\s*\d+\s*개(입)?(?=\s|$)/g,'').trim()+(lo.n>1?` ${lo.n}개`:'');
   return{q:str(q,80),spec:[m.spec,lo&&B.k==='z'&&`총 ${sizeT(lo)}`].filter(Boolean).join(', '),code:m.code||'',list:m.list||0,lo}};
@@ -203,23 +465,27 @@ function spark(H,name){
 }
 function drawW(){
   $('nv').hidden=!W.db&&!W.ro;$('wf').hidden=!!W.ro;$('mw').hidden=W.view!=='w';$('mc').hidden=W.view==='w';for(const b of document.querySelectorAll('[data-v]'))b.setAttribute('aria-pressed',String(b.dataset.v===(W.view||'c')));
-  if(!W.db&&!W.ro)return;$('wn').textContent=W.list.length||'';
+  if(!W.db&&!W.ro)return;document.documentElement.style.overscrollBehaviorY=W.view==='w'?'contain':'';
+  const LS=W.list.filter(w=>!W.gone.has(w.id)),drops=scan();$('wn').textContent=LS.length||'';V.wb=drops?`<span class="mo-n" aria-label="가격이 내린 상품 ${drops}개">${drops}</span>`:'';M.slide($('nv').firstElementChild,'[aria-pressed=true]','nv');V.wd=W.ready?'':'<div class="mo-ind-bar"></div>';
   const J=W.job,old=J&&Date.now()-Date.parse(J.at)>30*36e5;
   V.wi=!W.ready?'목록을 불러오고 있습니다.':`${J?.when?`${esc(str(J.when,60))} 새 가격을 찾습니다.`:'정해진 시간에 새 가격을 찾습니다.'} ${J?.at?`<span class="${old?'warn':''}">마지막 갱신 ${when(J.at)}${old?', 갱신이 멈춘 것 같습니다':''}.</span>`:'아직 자동 갱신 기록이 없습니다.'} 가격은 배송비를 더하고 쿠폰과 카드 할인은 뺀 금액입니다.${W.ro?' 여기서는 보기만 할 수 있고, 상품은 Claude에서 여는 페이지에서 추가하거나 뺍니다.':''}`;
   // 상품이 많고 분류가 둘 이상일 때만 분류 단추를 보여준다
-  const K=new Map();for(const w of W.list){const c=w.cat||'기타';K.set(c,(K.get(c)||0)+1)}const many=W.list.length>7&&K.size>1;if(!many||!K.has(W.cat))W.cat='';
-  $('wc').hidden=!many;V.wc=many?[['',W.list.length],...[...K].sort((a,b)=>b[1]-a[1])].map(([c,n])=>`<button data-wc="${esc(c)}" aria-pressed="${c===W.cat}">${esc(c||'전체')} ${n}</button>`).join(''):'';
-  V.wl=W.list.filter(w=>!W.cat||(w.cat||'기타')===W.cat).map(w=>{const P=W.price[w.id],lo=news(P)[0],H=pts(P),now=lo?plain(lo):0,pv=H.length>1?H[H.length-2]:null,df=now&&pv?now-pv.p:0,min=H.length>2&&now&&now<=Math.min(...H.map(x=>x.p))&&H.some(x=>x.p>now),u=lo&&(/^https:\/\//.test(lo.url||'')?lo.url:shop(lo.store,w.q));
-    return`<li><div><h3>${esc(w.q)}</h3><p>${[w.cat!=='기타'&&esc(w.cat),esc(w.spec),esc(w.code)].filter(Boolean).join(' · ')}</p></div><div>${now?`<p class="now">${won(now)}원${df?`<i class="${df<0?'dn':''}">${df<0?'▼':'▲'} ${won(Math.abs(df))}원 ${df<0?'내림':'오름'}</i>`:min?'<i class="dn">기록 중 최저</i>':''}</p><p>${[u?`<a href="${esc(u)}">${esc(lo.store)}</a>`:esc(lo.store),lo.shipping===null||lo.shipping===undefined?'배송비 확인 필요':+lo.shipping?`배송비 ${won(+lo.shipping)}원 포함`:'무료배송',P.at&&`${when(P.at)} 확인`,aged(lo,P)?`<span class="warn">${esc(date(lo.asof))} 가격이라 지금과 다를 수 있음</span>`:lo.asof&&date(lo.asof)?`${esc(date(lo.asof))} 가격`:'가격 날짜 모름',P.miss>0&&'이번에는 새 가격을 못 찾음'].filter(Boolean).join(' · ')}</p>`:`<p>${P?.miss>0?'가격을 찾지 못했습니다. 이름에 용량이나 모델번호를 더해 보세요.':'다음 갱신 때 가격을 찾습니다.'}</p>`}</div><div>${spark(H,w.q)}</div><div class="ac">${now||!W.ro?`<button data-wo="${esc(w.id)}">${now?'쇼핑몰별 가격':'지금 찾기'}</button>`:''}${W.ro?'':`<button class="rm" data-wr="${esc(w.id)}">${W.rm===w.id?'기록까지 지우기':'빼기'}</button>`}</div>${H.length>1?`<details data-h="${esc(w.id)}"${W.open===w.id?' open':''}><summary>가격 기록 ${H.length}번</summary><table>${H.slice(-12).reverse().map(x=>`<tr><td>${when(x.t)}</td><td>${won(x.p)}원</td><td>${esc(x.s)}</td></tr>`).join('')}</table></details>`:''}</li>`}).join('')||(W.ready?'<li class="em">아직 지켜보는 상품이 없습니다. 위에 상품 이름을 적거나, 가격 비교 결과에서 ‘이 가격 지켜보기’를 누르세요.</li>':'');
+  const K=new Map();for(const w of LS){const c=w.cat||'기타';K.set(c,(K.get(c)||0)+1)}const many=LS.length>7&&K.size>1,ws=LS.filter(w=>isWish(w.q)).length;if(W.cat==='♥'?!ws:!many||!K.has(W.cat))W.cat='';
+  $('wtl').hidden=!LS.length;$('wc').hidden=!many&&!ws;V.wc=[['',LS.length],...ws?[['♥',ws]]:[],...many?[...K].sort((a,b)=>b[1]-a[1]):[]].map(([c,n])=>`<button class="mo-chip" data-wc="${esc(c)}" aria-pressed="${c===W.cat}">${esc(c==='♥'?'찜한 것만':c||'전체')} ${n}</button>`).join('');
+  once('wo','a',()=>M.drop('ws','순서',[['add','추가한 순서'],['drop','많이 내린 순서'],['low','싼 순서'],['want','사고 싶은 순서']],wsort));
+  const by={drop:w=>{const H=pts(W.price[w.id]),n=nowW(w);return n&&H.length>1?n/H[H.length-2].p-1:0},low:w=>nowW(w)||1/0,want:w=>-(want[flat(w.q)]||0)-(isWish(w.q)?.5:0)}[wsort];
+  const SH=LS.filter(w=>!W.cat||(W.cat==='♥'?isWish(w.q):(w.cat||'기타')===W.cat));if(by)SH.sort((a,b)=>by(a)-by(b)||0);
+  V.wl=!W.ready&&!SH.length?M.skel(4).replaceAll('<div class="mo-sk"','<li class="mo-skl"><div class="mo-sk"').replaceAll('</i></div>','</i></div></li>'):SH.map(w=>{const P=W.price[w.id],lo=news(P)[0],H=pts(P),now=lo?plain(lo):0,pv=H.length>1?H[H.length-2]:null,df=now&&pv?now-pv.p:0,min=H.length>2&&now&&now<=Math.min(...H.map(x=>x.p))&&H.some(x=>x.p>now),u=lo&&(/^https:\/\//.test(lo.url||'')?lo.url:shop(lo.store,w.q));
+    return`<li><div><h3>${fresh[w.id]?'<span class="mo-dot" role="img" aria-label="가격 바뀜"></span>':''}${esc(w.q)}</h3><p>${[w.cat!=='기타'&&esc(w.cat),esc(w.spec),esc(w.code)].filter(Boolean).join(' · ')}</p>${isWish(w.q)?M.stars(w.q,want[flat(w.q)]||0,w.q+' 사고 싶은 정도'):''}</div><div>${now?`<p class="now">${min||df<0?'<span class="mo-pulse"></span>':''}${won(now)}원${df?`<i class="${df<0?'dn':''}">${df<0?'▼':'▲'} ${won(Math.abs(df))}원 ${df<0?'내림':'오름'}</i>`:min?'<i class="dn">기록 중 최저</i>':''}</p><p>${[u?`<a href="${esc(u)}">${esc(lo.store)}</a>`:esc(lo.store),lo.shipping===null||lo.shipping===undefined?'배송비 확인 필요':+lo.shipping?`배송비 ${won(+lo.shipping)}원 포함`:'무료배송',P.at&&`${when(P.at)} 확인`,aged(lo,P)?`<span class="warn">${esc(date(lo.asof))} 가격이라 지금과 다를 수 있음</span>`:lo.asof&&date(lo.asof)?`${esc(date(lo.asof))} 가격`:'가격 날짜 모름',P.miss>0&&'이번에는 새 가격을 못 찾음'].filter(Boolean).join(' · ')}</p>`:`<p>${P?.miss>0?'가격을 찾지 못했습니다. 이름에 용량이나 모델번호를 더해 보세요.':'다음 갱신 때 가격을 찾습니다.'}</p>`}</div><div>${spark(H,w.q)}</div><div class="ac">${now||!W.ro?`<button data-wo="${esc(w.id)}">${now?'쇼핑몰별 가격':'지금 찾기'}</button>`:''}${W.ro?'':`<button class="rm" data-wr="${esc(w.id)}">빼기</button>`}${wishB(w.q)}</div>${H.length>1?`<details class="mo-acc${W.open===w.id?' up':''}" data-h="${esc(w.id)}"${W.open===w.id?' open':''}><summary>가격 기록 ${H.length}번</summary><div><table>${H.slice(-12).reverse().map(x=>`<tr><td>${when(x.t)}</td><td>${won(x.p)}원</td><td>${esc(x.s)}</td></tr>`).join('')}</table></div></details>`:''}</li>`}).join('')||(W.ready?'<li class="em">아직 지켜보는 상품이 없습니다. 위에 상품 이름을 적거나, 가격 비교 결과에서 ‘이 가격 지켜보기’를 누르세요.</li>':'');M.more($('wl'),'wl'+W.cat+wsort,10);
 }
 const failW=e=>say(e?.code==='quota_exceeded'?'저장 공간이 가득 찼습니다. 지켜보는 상품을 줄여 주세요.':'저장하지 못했습니다. 잠시 뒤 다시 시도해 주세요.');
 async function addW(w,P){
   if(!W.ready)return say('목록을 불러오는 중입니다. 잠시 뒤 다시 눌러 주세요.');
-  if(W.list.some(x=>flat(x.q)===flat(w.q)&&(x.spec||'')===(w.spec||'')))return say('이미 지켜보는 상품입니다.');
+  if(W.list.some(x=>flat(x.q)===flat(w.q)&&(x.spec||'')===(w.spec||'')))return M.toast('이미 지켜보는 상품입니다');
   if(W.list.length>=MAXW)return say(`지켜보는 상품은 ${MAXW}개까지입니다. 다른 상품을 빼고 추가해 주세요.`);
-  try{const d=W.db.collection('watch').doc();if(P)await W.db.doc('prices/'+d.id).set(P);await d.set({...w,added:new Date().toISOString()});say(`‘${w.q}’ 가격을 지켜봅니다.${P?'':' 다음 갱신 때 가격을 찾습니다.'}`);return 1}catch(e){failW(e)}
+  try{const d=W.db.collection('watch').doc();if(P)await W.db.doc('prices/'+d.id).set(P);await d.set({...w,added:new Date().toISOString()});M.toast(`‘${w.q}’ 가격을 지켜봅니다.${P?'':' 다음 갱신 때 가격을 찾습니다.'}`,{ok:1});return 1}catch(e){failW(e)}
 }
-const view=v=>{W.view=v;W.touched=1;W.rm='';drawW();scrollTo(0,0)};
+const view=v=>{W.view=v;W.touched=1;if(v!=='w')fresh={};drawW();scrollTo(0,0)};
 // 비교 결과를 지켜보기 형식으로 바꾼다. 같은 구성의 확인된 새 상품만 담는다
 const packW=()=>{const x=wname(),lo=x.lo;if(!lo)return null;const same=rank(cur.sel).ok.filter(o=>o.v===2&&o.kd==='new'&&(o.n||1)===(lo.n||1)&&(o.z||0)===(lo.z||0)).slice(0,15);
   const offers=same.map(o=>({store:o.s,price:o.p+(o.o?.a||0),shipping:o.h,kind:'new',count:o.n||1,...(o.z?{total:{amount:o.z,unit:o.zu}}:{}),via:o.via||'',url:o.m?'':o.u||'',discounts:(o.d||[]).map(d=>({type:d.k,name:d.n,amount:d.a||0,rate:d.r||0,max:d.max||0,min:d.min||0,stack:!!d.st,freeShipping:!!d.free,when:d.w||''}))}));
@@ -232,31 +498,45 @@ const relOf=c=>{const own=new Set([c.q,...c.models.flatMap(m=>[m.n,c.q+m.n])].ma
 // 내용이 바뀐 칸만 다시 그린다
 const V=new Proxy({},{set(m,i,s){if(m[i]!==s){m[i]=s;$(i).innerHTML=s}return true}});
 function draw(){
-  fix(cur);const M=cur.models,g=cur.sel,{ok,no,B,key}=rank(g),multi=!!B.k,lo=ok[0],mo=M[g],mine_=cur.offers.filter(o=>o.g===g&&!o.m);
+  fix(cur);const M_=cur.models,g=cur.sel,{ok,no,B,key}=rank(g),multi=!!B.k,lo=ok[0],mo=M_[g],mine_=cur.offers.filter(o=>o.g===g&&!o.m);
   const one=new Set(mine_.map(o=>o.t)).size===1?mine_[0].t:'';
   const row=(o,i,rank)=>{const x=pay(o),lot=rank&&key(o)===key(lo),off=x.L.reduce((s,d)=>s+d.v,0),df=lo?key(o)-key(lo):0,C=(l,v,c)=>`<span class="${c||''}"><i>${l}</i>${v}</span>`;
     return `<li class="${lot?'lo':''}"><span class="rk">${rank?1+ok.filter(z=>key(z)<key(o)).length:''}</span><div class="sh">${link(o)}${o.t&&o.t!==one?`<p class="t">${esc(o.t)}</p>`:''}<p>${[o.why&&`<b>${esc(o.why)}</b>`,!o.why&&o.kd==='abroad'&&'해외 직구, 관부가세 확인',!o.why&&o.kd==='used'&&'중고, 리퍼, 반품',o.o?.a&&`${esc(o.o.n||'옵션')} +${won(o.o.a)}원 포함`,...x.L.map(d=>`${esc(d.n)} ${d.ship?'무료배송':`-${won(d.v)}원`}${d.w?` (${esc(d.w)})`:''}`),(multi||!rank)&&(o.z&&(B.k==='z'||!rank)?`총 ${sizeT(o)}`:B.k==='n'&&`${o.n||1}개 묶음`),o.pt&&`적립 ${esc(o.pt)} 별도`,o.via&&(o.via==='붙여넣은 화면'?o.via:`${esc(o.via)} 표시 가격`),o.as&&`${esc(o.as)} 기준`,o.tmp?'출처 확인 중':o.v<2&&!o.m&&o.why!=='출처 확인 안 됨'&&'출처 주소 확인 필요',o.m&&'직접 입력'].filter(Boolean).join(' · ')}</p>${o.m?`<button class="x" data-x="${cur.offers.indexOf(o)}">지우기</button>`:''}</div><div class="cs">${C('판매가',won(x.base)+'원')}${C('할인',off?`-${won(off)}원`:'없음',off?'off':'uk')}${C('배송비',x.h===null?'확인 필요':x.h?`+${won(x.h)}원`:'무료',x.h===null?'uk':'')}</div><div class="pay"><strong>${won(total(o))}원</strong><small>${!rank?'':multi?`${B.lb}${won(key(o))}원`:lot?'최저가':`+${won(df)}원`}</small></div></li>`};
   const bill=o=>{const x=pay(o),R=(a,b,w,c)=>`<div class="${c||''}"><dt>${a}${w?`<span>${w}</span>`:''}</dt><dd>${b}</dd></div>`;return `<dl class="bill num">${R('판매가',won(o.p)+'원')}${o.o?.a?R('옵션 추가금','+'+won(o.o.a)+'원',esc(o.o.n||'')):''}${x.L.map(d=>R(KN[d.k],d.ship?'무료배송':'-'+won(d.v)+'원',esc([d.n!==KN[d.k]&&d.n,d.w].filter(Boolean).join(', ')),'off')).join('')}${R('배송비',x.h===null?'확인 필요':x.h?'+'+won(x.h)+'원':'무료',o.h===null?'':esc(o.hw||''))}${R('결제 금액'+(B.k==='z'?` (${sizeT(o)})`:o.n>1?` (${o.n}개)`:''),won(x.t)+'원','','sum')}</dl>`};
   const pl=ok.map(o=>({o,t:pay(o,1).t/B.q(o)})).sort((a,b)=>a.t-b.t)[0],un=B.su;
   const low=i=>{const x=rank(i);return x.ok[0]?`${x.B.lb}${won(x.key(x.ok[0]))}원부터 · ${x.ok.length}곳`:x.no.length?`${won(total(x.no[0]))}원 · ${x.no[0].why.split(',')[0]}`:'가격 없음'};
-  const tabs=M.length>1?`<div class="mods num" role="group" aria-label="모델 고르기">${M.map((m,i)=>`<button data-g="${i}" aria-pressed="${i===g}"><b>${esc(m.n)}</b><span>${low(i)}</span></button>`).join('')}</div>`:'';rank(g);
-  V.tt=`<h2>${esc(cur.q)}</h2><p class="dim">${[cur.demo&&'예시 화면',`${date(cur.at)} 검색`,CATS[cur.cat]&&cur.cat!=='기타'&&cur.cat,M.length>1&&`모델 ${M.length}개`,`가격 ${cur.offers.length}건`,cur.sec&&`${cur.sec}초 걸림`].filter(Boolean).join(' · ')}</p>${tabs}${mo.code||mo.spec||mo.list||one?`<p class="dim num" style="margin-top:12px">${[M.length>1&&`<b>${esc(mo.n)}</b>`,mo.code&&esc(mo.code),mo.spec&&esc(mo.spec),mo.list&&`공식 판매가 ${won(mo.list)}원`,!mo.code&&one&&esc(one)].filter(Boolean).join(' · ')}</p>`:''}`;
+  const tabs=M_.length>1?`<div class="mods num" role="group" aria-label="모델 고르기">${M_.map((m,i)=>`<button data-g="${i}" aria-pressed="${i===g}"><b>${esc(m.n)}</b><span>${low(i)}</span></button>`).join('')}</div>`:'';rank(g);
+  const rx=rec.find(x=>x.q===cur.q);
+  V.tt=`<div class="tth"><h2>${esc(cur.q)}</h2>${fnd===cur?'<span class="mo-live">검색 중</span>':''}${rx&&!cur.demo?`<button type="button" class="mo-ic mk" data-pin="${esc(cur.q)}" aria-pressed="${!!rx.pin}" aria-label="최근 찾은 상품 맨 위에 고정">${M.MARK}</button>`:''}</div><p class="dim">${[cur.demo&&'예시 화면',`${date(cur.at)} 검색`,CATS[cur.cat]&&cur.cat!=='기타'&&cur.cat,M_.length>1&&`모델 ${M_.length}개`,`가격 ${cur.offers.length}건`,cur.sec&&`${cur.sec}초 걸림`].filter(Boolean).join(' · ')}</p>${tabs}${mo.code||mo.spec||mo.list||one?`<p class="dim num" style="margin-top:12px">${[M_.length>1&&`<b>${esc(mo.n)}</b>`,mo.code&&esc(mo.code),mo.spec&&esc(mo.spec),mo.list&&`공식 판매가 ${won(mo.list)}원`,!mo.code&&one&&esc(one)].filter(Boolean).join(' · ')}</p>`:''}`;
   const note=cur.note?`<p class="n">${esc(cur.note)}</p>`:'';
-  V.win=lo?`<div><p class="lb">${pay(lo).L.length?'혜택을 모두 적용한 최적 가격':'최적 가격'}</p><p class="p num">${won(key(lo))}<small>원${un}</small></p><p class="w">${esc([...new Set(ok.filter(o=>key(o)===key(lo)).map(o=>o.s))].join(', '))}</p>${!lo.m&&href(lo)?`<a class="go" href="${esc(href(lo))}">가격 확인하러 가기</a>`:''}<p class="alt">${pay(lo).L.length&&pl.t>key(lo)?`혜택 조건 없이 사면 <b class="num">${esc(pl.o.s)} ${won(pl.t)}원${un}</b>이 가장 쌉니다. 혜택을 쓰면 <b class="num">${won(pl.t-key(lo))}원${un}</b> 아낍니다.`:pay(lo).L.length?'혜택 조건 없이 사도 같은 가격이 있습니다.':'쿠폰이나 카드 조건 없이 살 수 있는 가격입니다.'}${pay(lo).h===null?' 배송비가 확인되지 않아 결제 금액이 늘 수 있습니다.':''}${B.k!=='z'&&mo.list>key(lo)&&(multi||(lo.n||1)===1)&&lo.kd==='new'?` 공식 판매가보다 ${won(mo.list-key(lo))}원 쌉니다.`:''}${lo.v<2&&!lo.m?' 출처 페이지 주소를 확인하지 못한 가격이니 쇼핑몰에서 꼭 확인하세요.':''}</p>${note}</div><div class="r">${bill(lo)}</div>`:`<div class="none"><p class="w">${no.length?'조건에 맞는 새 상품 가격이 아직 없습니다':'비교할 가격을 찾지 못했습니다'}</p><p class="n">${no.length?`아래 ‘순위에서 뺀 가격’에 ${no.length}건이 있습니다. 해외 직구나 중고도 괜찮으면 위에서 포함을 켜세요.`:'‘이 모델 더 찾기’를 누르거나, 아래에서 쇼핑몰을 열어 화면을 붙여넣어 보세요.'}</p>${note}</div>`;
+  const top=ok.length>1?Math.max(...ok.map(key)):0,pc=lo&&top?Math.round((1-key(lo)/top)*100):0;
+  V.win=lo?`<div>${wishB(wname().q,'mo-wish')}<p class="lb">${pay(lo).L.length?'혜택을 모두 적용한 최적 가격':'최적 가격'}</p><p class="p num"><span id="bp">${won(key(lo))}</span><small>원${un}</small></p><div class="wr">${pc>0?M.ring('pc',pc,pc+'%',`가장 비싼 곳보다 ${pc}% 쌈`):''}<div><p class="w">${esc([...new Set(ok.filter(o=>key(o)===key(lo)).map(o=>o.s))].join(', '))}</p>${pc>0?`<span class="dim">가장 비싼 곳보다 ${won(top-key(lo))}원 쌈</span>`:''}</div></div>${!lo.m&&href(lo)?`<a class="go" href="${esc(href(lo))}">가격 확인하러 가기</a>`:''}<p class="alt">${pay(lo).L.length&&pl.t>key(lo)?`혜택 조건 없이 사면 <b class="num">${esc(pl.o.s)} ${won(pl.t)}원${un}</b>이 가장 쌉니다. 혜택을 쓰면 <b class="num">${won(pl.t-key(lo))}원${un}</b> 아낍니다.`:pay(lo).L.length?'혜택 조건 없이 사도 같은 가격이 있습니다.':'쿠폰이나 카드 조건 없이 살 수 있는 가격입니다.'}${pay(lo).h===null?' 배송비가 확인되지 않아 결제 금액이 늘 수 있습니다.':''}${B.k!=='z'&&mo.list>key(lo)&&(multi||(lo.n||1)===1)&&lo.kd==='new'?` 공식 판매가보다 ${won(mo.list-key(lo))}원 쌉니다.`:''}${lo.v<2&&!lo.m?' 출처 페이지 주소를 확인하지 못한 가격이니 쇼핑몰에서 꼭 확인하세요.':''}</p>${note}</div><div class="r">${bill(lo)}</div>`:fnd===cur?`<div class="ld"><i class="mo-shim"></i><i class="mo-shim"></i><i class="mo-shim"></i><p class="dim">가격을 찾는 대로 여기에 나옵니다</p></div>`:`<div class="none"><p class="w">${no.length?'조건에 맞는 새 상품 가격이 아직 없습니다':'비교할 가격을 찾지 못했습니다'}</p><p class="n">${no.length?`아래 ‘순위에서 뺀 가격’에 ${no.length}건이 있습니다. ${cur.hide?.length?'‘쇼핑몰 골라 보기’에서 뺀 곳을 다시 넣거나, ':''}해외 직구나 중고도 괜찮으면 위에서 포함을 켜세요.`:'‘이 모델 더 찾기’를 누르거나, 아래에서 쇼핑몰을 열어 화면을 붙여넣어 보세요.'}</p>${note}</div>`;
+  M.rollFrom($('bp'),'bp');
   $('ic').checked=!!mine.c;$('ik').checked=!!mine.k;$('im').checked=!!mine.m;$('if').checked=!!mine.f;$('ms').textContent=mine.own.length?`가진 카드와 멤버십 ${mine.own.length}개`:'가진 카드와 멤버십';
-  $('mh').textContent=mine.own.length?'고른 카드와 멤버십의 할인만 계산합니다. 모든 카드에 적용되는 할인은 함께 넣습니다.':'지금은 모든 카드와 멤버십이 있다고 보고 계산합니다. 가진 것만 고르면 내가 낼 금액으로 바뀝니다.';
-  V.chips=[...CARDS,...MEMS].map(x=>`<button data-o="${x}" aria-pressed="${mine.own.includes(x)}">${nm(x)}</button>`).join('');
-  $('cnt').textContent=ok.length?`${ok.length}곳${multi?`, ${B.lb}가격 기준`:''}`:'';
-  V.of=ok.map((o,i)=>row(o,i,1)).join('')||'<li class="em">아직 비교할 가격이 없습니다.</li>';
+  const only=mine.mode?mine.mode==='own':!!mine.own.length;$('ra').checked=!only;$('ro').checked=only;$('mh').textContent=!only?'':mine.own.length?'고른 것의 할인만 계산합니다. 모든 카드에 적용되는 할인은 함께 넣습니다.':'아래에서 가진 카드와 멤버십을 고르세요. 고르기 전에는 모두 있다고 보고 계산합니다.';$('mh').hidden=!only;
+  {const n=mine.c+mine.k+mine.m;for(const b of $('bs').querySelectorAll('button'))b.setAttribute('aria-pressed',String(n===3*b.dataset.b));M.slide($('bs'),'[aria-pressed=true]','bs')}
+  V.chips=[...CARDS,...MEMS].map(x=>`<button class="mo-chip" data-o="${x}" aria-pressed="${mine.own.includes(x)}">${nm(x)}</button>`).join('');
+  const ck=cur.q+'|'+g;if(K1.ck!==ck){K1.ck=ck;lim=100}const wideR=lo&&ok.length>3&&key(ok[ok.length-1])>key(lo)*1.05;$('fs').hidden=!wideR;$('fw').hidden=ok.length+no.length<2;
+  once('fs',ck,()=>M.slider('lim','최저가에서',lim,5,100,5,v=>v>=100?'모두 보기':`${v}% 비싼 곳까지`));once('fo','a',()=>M.drop('os','순서',[['pay','결제 금액 순서'],['base','판매가 순서'],['ship','무료배송 먼저'],['like','자주 쓰는 쇼핑몰 먼저']],osort));
+  const names=[...new Set(cur.offers.filter(o=>o.g===g).map(o=>o.s))];$('fl').hidden=names.length<2;once('fm',ck+names.join(),()=>M.multi('shop','순위에 넣을 쇼핑몰',names.map(n=>[n,n]),names.filter(n=>!cur.hide?.includes(n))));
+  const sf={base:o=>pay(o,1).base/B.q(o),ship:o=>pay(o).h===0?0:1,like:o=>liked(o.s)?0:1}[osort],vis=ok.filter(o=>!wideR||lim>=100||key(o)<=key(lo)*(1+lim/100));if(sf)vis.sort((a,b)=>sf(a)-sf(b)||key(a)-key(b));
+  $('cnt').textContent=ok.length?`${ok.length}곳${vis.length<ok.length?` 중 ${vis.length}곳`:''}${multi?`, ${B.lb}가격 기준`:''}`:'';
+  V.of=vis.map((o,i)=>row(o,i,1)).join('')||(fnd===cur?'<li class="em">'+M.skel(4)+'</li>':'<li class="em">아직 비교할 가격이 없습니다.</li>');M.more($('of'),'of'+ck+osort,10);
+  {const n0=cur.offers.find(o=>o.g===g)?.n||1;if(K1.an!==ck+n0){K1.an=ck+n0;$('an').value='';$('anb').innerHTML=M.stepper('an',Math.min(n0,200),1,200,'개','묶음 수량')}}
   $('abroad').checked=!!mine.a;$('used').checked=!!mine.u;$('more').hidden=!!cur.demo||!caps?.webSearch;$('more').disabled=$('re').disabled=!!ctl;$('re').hidden=$('more').hidden;$('wt').hidden=!W.db||!!cur.demo||!!ctl;{const w=watched();$('wt').disabled=!!w;$('wt').textContent=w?'지켜보는 중':'이 가격 지켜보기'}$('pb').disabled=!!ctl;$('cs').hidden=!no.length;V.co=no.map((o,i)=>row(o,i,0)).join('');
-  V.shops=SHOPS.filter(([n])=>!CATS[cur.cat]||COMMON.includes(n)||CATS[cur.cat][2].includes(n)).map(([n,u])=>`<a href="${esc(u+encodeURIComponent(mname(g)))}">${n}</a>`).join('');
+  V.shops=SHOPS.filter(([n])=>!CATS[cur.cat]||COMMON.includes(n)||CATS[cur.cat][2].includes(n)).sort((a,b)=>like.includes(b[0])-like.includes(a[0])).map(([n,u])=>`<span class="shp"><a href="${esc(u+encodeURIComponent(mname(g)))}">${n}</a><button type="button" class="mo-ic" data-lk="${esc(n)}" aria-pressed="${like.includes(n)}" aria-label="${esc(n)} 자주 쓰는 쇼핑몰로 표시">${M.HEART}</button></span>`).join('');
   const R=relOf(cur),wait=seek===cur,can=!R.length&&!wait&&!cur.demo&&!!caps?.webSearch;$('ss').hidden=!R.length&&!wait&&!can;$('sw').hidden=!wait||!!R.length;$('sf').hidden=!can;$('sf').disabled=!!ctl;
   V.sim=[['alt','비슷한 상품'],['with','함께 쓰는 상품']].map(([k,t])=>{const L=R.filter(x=>(x.k||'alt')===k);return L.length?`<div><h4>${t}</h4><ul class="sim">${L.map(x=>{const u=x.s&&(x.v===2&&/^https:\/\//.test(x.u||'')?x.u:shop(x.s,x.n));return`<li><div><b>${esc(x.n)}</b><p>${[esc(x.w),x.s&&(u?`<a href="${esc(u)}">${esc(x.s)}</a>`:esc(x.s))].filter(Boolean).join(' · ')}</p></div><div>${x.p?`<strong>${won(x.p)}원</strong>`:''}<button data-s="${cur.sim.indexOf(x)}" aria-label="${esc(x.n)} 가격 비교"${ctl?' disabled':''}>가격 비교</button></div></li>`}).join('')}</ul></div>`:''}).join('');
-  V.rec=rec.map((r,i)=>`<li><button class="r" data-r="${i}"><b>${esc(r.q)}</b><span class="num">${date(r.at)}${r.low?` · ${r.lb??(r.n>1?'개당 ':'')}${won(r.low)}원 ${esc(r.s)}${r.mn?` (${esc(r.mn)})`:''}`:''}${r.prev&&r.low&&r.prev!==r.low?` · 지난번보다 ${won(Math.abs(r.low-r.prev))}원 ${r.low<r.prev?'내림':'오름'}`:''}</span></button><button class="d" data-d="${i}" aria-label="${esc(r.q)} 지우기">지우기</button></li>`).join('')||'<li><p class="dim" style="padding:12px 0">상품을 찾으면 여기에 쌓입니다. 다시 찾으면 지난번 가격과 비교해 드립니다.</p></li>';
+  M.pages($('sim'),'쪽');
+  $('ws').hidden=!wish.length;V.wsl=[...wish].sort((a,b)=>(want[b.k]||0)-(want[a.k]||0)).map(w=>`<li class="w"><button class="r" data-ow="${esc(w.k)}"><b>${esc(w.q)}</b><span>${w.p?`${w.u||''}${won(w.p)}원 ${esc(w.at)}`:'가격 비교하기'}</span></button>${wishB(w.q)}${M.stars(w.q,want[w.k]||0,w.q+' 사고 싶은 정도')}</li>`).join('');
+  V.rec=rec.map((r,i)=>[r,i]).sort((a,b)=>(b[0].pin||0)-(a[0].pin||0)).map(([r,i])=>`<li><button class="r" data-r="${i}"><b>${esc(r.q)}</b><span class="num">${date(r.at)}${r.low?` · ${r.lb??(r.n>1?'개당 ':'')}${won(r.low)}원 ${esc(r.s)}${r.mn?` (${esc(r.mn)})`:''}`:''}${r.prev&&r.low&&r.prev!==r.low?` · 지난번보다 ${won(Math.abs(r.low-r.prev))}원 ${r.low<r.prev?'내림':'오름'}`:''}</span></button><button type="button" class="mo-ic mk" data-pin="${esc(r.q)}" aria-pressed="${!!r.pin}" aria-label="${esc(r.q)} 맨 위에 고정">${M.MARK}</button><button class="d" data-d="${i}" aria-label="${esc(r.q)} 지우기">지우기</button></li>`).join('')||'<li><p class="dim" style="padding:12px 0">상품을 찾으면 여기에 쌓입니다. 다시 찾으면 지난번 가격과 비교해 드립니다.</p></li>';
 }
 const save=()=>{if(!cur.demo)put('pf.cur',{...cur,offers:cur.offers.filter(o=>!o.tmp)});
   if(cur.ts&&!ctl){hist=[cur,...hist.filter(x=>x!==cur&&flat(x.q)!==flat(cur.q))].slice(0,12);put('pf.hist',hist)}put('pf.rec',rec)};
-const say=(t,busy)=>{$('st').hidden=!t;$('msg').textContent=t;$('stop').hidden=!busy};
+const say=(t,busy)=>{$('st').hidden=!t;$('msg').textContent=t;$('stop').hidden=!busy;$('mt').classList.toggle('on',!!busy);if(!busy)$('sx').innerHTML=''};
+const tell=t=>{say('');M.toast(t,{ok:1})};
+// 끝난 검색 수(전체 n개 가운데)와 지금 단계. 몇 개인지 모르는 일은 흐르는 띠로만 보여준다
+const prog=x=>{if(x)Object.assign(pg,x);$('sx').innerHTML=pg?.n?(pg.n>2?M.steps(['모델 알아보기','쇼핑몰 가격 찾기','연관 상품 찾기'],pg.s):'')+M.bar('sx'+pg.id,Math.min(pg.d/pg.n,1)*100,'검색 진행'):'<div class="mo-ind-bar"></div>'};
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 // 같은 상품 페이지인지: 사이트 + 상품 번호로 비교 (모바일 주소, 추적 값 차이는 무시)
 const pid=u=>{try{const x=new URL(u);if(!/^https?:$/.test(x.protocol))return null;const L=x.hostname.split('.'),site=L.slice(/^(co|ne|or|go)$/.test(L[L.length-2])?-3:-2).join('.');
@@ -332,10 +612,10 @@ const known=(c,g)=>JSON.stringify(c.offers.filter(o=>!o.m&&!o.tmp&&(g===undefine
 const oops=e=>ctl?.signal.aborted||e?.code==='cancelled'?'검색을 그만뒀습니다.':e?.code==='rate_limited'?'Claude 사용 한도에 닿았습니다. 잠시 뒤 다시 시도해 주세요.':e?.code==='not_granted'?'권한을 허용해야 가격을 찾을 수 있습니다.':'';
 // 오래 걸리는 일을 감싼다: 진행 표시, 그만두기, 끝난 뒤 화면 정리
 async function busy(work){
-  if(ctl)return;ctl=new AbortController();$('go').disabled=true;$('go').textContent='찾는 중';let step='',end='';const t0=Date.now(),show=()=>say(`${step} ${Math.round((Date.now()-t0)/1000)}초 지났습니다.`,1),set=s=>{step=s;show()};
-  tick=setInterval(show,1000);draw();
+  if(ctl)return;ctl=new AbortController();pg={id:Date.now(),n:0,d:0,s:0};M.busy($('go'),1,'찾는 중');let step='',end='';const t0=Date.now(),show=()=>say(`${step} ${Math.round((Date.now()-t0)/1000)}초 지났습니다.`,1),set=s=>{step=s;show()};
+  tick=setInterval(show,1000);draw();prog();
   try{end=await work(set)}catch(e){end=oops(e)||'가격을 찾지 못했습니다. 잠시 뒤 다시 시도해 주세요.'}
-  finally{clearInterval(tick);ctl.abort();ctl=null;seek=null;save();$('go').disabled=false;$('go').textContent='가격 비교';draw();say(end)}
+  finally{clearInterval(tick);ctl.abort();ctl=null;seek=fnd=null;save();M.busy($('go'),0);draw();end?.ok?tell(end.ok):say(end);if(end?.win){M.confetti()}}
 }
 // 두 갈래로 나눠 동시에 찾고, 먼저 끝난 것부터 화면에 넣는다
 async function wide(s,c,M,g,set,label){
@@ -343,7 +623,7 @@ async function wide(s,c,M,g,set,label){
   const map=j=>g===undefined?j:{...j,offers:arr(j.offers).map(o=>({...o,m:g}))};
   await Promise.all(parts(c.cat).map(async(part,i)=>{const id='p'+i,put_=(j,src)=>{drop(c,id);absorb(c,map(j),src);show(c);msg()};
     try{const r=await s(P2(c.q,M,part,known(c,g),g!==undefined),{webSearch:true,signal:ctl.signal,cache:false,onText:flow(t=>{drop(c,id);absorb(c,map(parse(t)),[],0,id);show(c);msg()})});put_(parse(r.text),r.sources);done++}
-    catch(e){put_(parse(e?.text||''),[]);err=err||e}}));
+    catch(e){put_(parse(e?.text||''),[]);err=err||e}prog({d:pg.d+1})}));
   return{done,err};
 }
 // 답이 써지는 동안 0.6초마다 지금까지의 내용을 넘긴다
@@ -360,31 +640,33 @@ async function related(s,c){
     if(n&&c.sim.filter(y=>y.k===k).length<4&&!c.sim.some(y=>flat(y.n)===flat(n)))c.sim.push({k,n,w:str(x.why,80),p:v?num(x.price??0):0,s:v?str(x.store,30):'',u:v===2?str(x.url,600):'',v})}
   if(seek===c)seek=null;if(cur===c){save();draw()}return err;
 }
-const remember=(c)=>{const{ok,B,key}=rank(c.sel),b=ok[0],old=rec.find(x=>x.q===c.q),mn=c.models.length>1?c.models[c.sel].n:'';
-  rec=[{q:c.q,at:c.at,low:b?Math.round(key(b)):0,lb:B.lb,s:b?.s||'',n:b?.n||1,mn,g:sig(),prev:old&&old.g===sig()&&(old.mn||'')===mn&&(old.lb||'')===B.lb?old.low:0},...rec.filter(x=>x.q!==c.q)].slice(0,12);save()};
+const remember=(c)=>{const{ok,B,key}=rank(c.sel),b=ok[0],old=rec.find(x=>x.q===c.q),mn=c.models.length>1?c.models[c.sel].n:'',low=b?Math.round(key(b)):0;
+  // 같은 모델을 같은 조건으로 찾았을 때만 지난번 가격과 견준다
+  const same=old&&old.low&&old.g===sig()&&(old.mn||'')===mn&&(old.lb||'')===B.lb,min=same?old.min||old.low:0;let k=0;
+  rec=[{q:c.q,at:c.at,low,lb:B.lb,s:b?.s||'',n:b?.n||1,mn,g:sig(),pin:old?.pin||0,min:min&&low?Math.min(min,low):low||min,prev:same?old.low:0},...rec.filter(x=>x.q!==c.q)].filter(x=>x.pin||k++<12);save();return!!(min&&low&&low<min)};
 const best=c=>{const w=c.models.map((_,i)=>rank(i).ok.length);return w.indexOf(Math.max(...w))};
 const find=q=>busy(async set=>{
   set('어떤 모델이 있는지 알아보고 있습니다. 가격은 찾는 대로 아래에 나옵니다.');
   const s=await S;if(!s||!caps?.webSearch){cur={q,at:today(),offers:[]};return'이 화면에서는 자동 검색을 쓸 수 없습니다. Claude에 로그인한 뒤 열거나, 아래에서 쇼핑몰을 바로 열어 확인해 보세요.'}
-  const c={q,at:today(),models:[],sel:0,offers:[],sim:[],note:''},t0=Date.now();let j={},src=[],job=null;
+  const c={q,at:today(),models:[],sel:0,offers:[],sim:[],note:''},t0=Date.now();let j={},src=[],job=null;prog({n:4});
   // 모델이 정해지면 첫 답이 끝나기를 기다리지 않고 쇼핑몰 검색을 시작한다
-  const start=j=>{if(job)return;c.cat=CATS[j.cat]?j.cat:'기타';c.models=arr(j.models).map(model).filter(m=>m.n).slice(0,8);if(!c.models.length)c.models=[{n:q}];cur=c;job=wide(s,c,c.models,undefined,set,'')};
-  const rel=related(s,c);
+  const start=j=>{if(job)return;c.cat=CATS[j.cat]?j.cat:'기타';c.models=arr(j.models).map(model).filter(m=>m.n).slice(0,8);if(!c.models.length)c.models=[{n:q}];cur=fnd=c;prog({s:1});job=wide(s,c,c.models,undefined,set,'')};
+  const rel=related(s,c).then(()=>prog({d:pg.d+1}));
   try{const r=await s(P1(q),{webSearch:true,signal:ctl.signal,cache:false,onText:flow(t=>{if(!/"offers"\s*:\s*\[/.test(t))return;const j=parse(t);if(!arr(j.models).length)return;start(j);drop(c,'a');absorb(c,j,[],0,'a');show(c)})});j=parse(r.text);src=r.sources}
   catch(e){if(oops(e)&&!job)throw e;j=parse(e?.text||'')}
-  drop(c,'a');if(job)absorb(c,j,src);else{const M=arr(j.models).map(model).filter(m=>m.n).slice(0,8);c.models=M.length?M:[{n:q}];absorb(c,j,src);start(j)}show(c);
+  prog({d:pg.d+1});drop(c,'a');if(job)absorb(c,j,src);else{const M=arr(j.models).map(model).filter(m=>m.n).slice(0,8);c.models=M.length?M:[{n:q}];absorb(c,j,src);start(j)}show(c);
   const{done,err}=await job;
-  if(seek===c)set('연관 상품을 마저 찾고 있습니다.');await rel;
+  prog({s:2});if(seek===c)set('연관 상품을 마저 찾고 있습니다.');await rel;
   const stop=err&&oops(err),n=c.offers.length;if(n&&!stop&&done===2){c.ts=Date.now();c.sec=Math.round((c.ts-t0)/1000)}
-  show(c);remember(c);
-  return n?`가격 ${n}건을 찾았습니다.${c.models.length>1?` 모델이 ${c.models.length}개 있으니 원하는 모델을 고르세요.`:''}${stop?' '+stop:done<2?' 일부 쇼핑몰은 찾지 못했습니다.':''}`:stop||'검색에서 가격을 찾지 못했습니다. 쇼핑몰을 열어 화면을 붙여넣으면 가격을 읽어 드립니다.';
+  show(c);const win=remember(c),R=t=>stop||done<2?t:{ok:t,win};
+  return n?R(`${win?'지금까지 찾은 가격 중 가장 쌉니다. ':''}가격 ${n}건을 찾았습니다.${c.models.length>1?` 모델이 ${c.models.length}개 있으니 원하는 모델을 고르세요.`:''}${stop?' '+stop:done<2?' 일부 쇼핑몰은 찾지 못했습니다.':''}`):stop||'검색에서 가격을 찾지 못했습니다. 쇼핑몰을 열어 화면을 붙여넣으면 가격을 읽어 드립니다.';
 });
 // 전에 찾은 상품은 저장한 결과를 바로 보여준다. 검색창에서는 3시간 안의 결과만 쓰고, 보고 있는 상품을 다시 찾으면 새로 검색한다
 const go=(q,old)=>{if(ctl)return;if(W.view==='w')view('c');W.touched=1;$('q').value=q;scrollTo(0,0);const x=hist.find(x=>flat(x.q)===flat(q)),m=x&&Math.round((Date.now()-x.ts)/6e4);
   if(!x||!old&&(m>=180||flat(cur.q)===flat(q)))return find(q);
   cur=x;save();draw();say(`${m<1?'방금':m<60?m+'분 전에':m<1440?Math.floor(m/60)+'시간 전에':date(x.at)+'에'} 찾은 결과입니다. 지금 가격이 궁금하면 '처음부터 새로 찾기'를 누르세요.`)};
-const more=()=>busy(async set=>{const s=await S,c=cur,g=c.sel,n=c.offers.length;if(!s)return'이 화면에서는 자동 검색을 쓸 수 없습니다.';
-  const{done,err}=await wide(s,c,[c.models[g]],g,set,`‘${c.models[g].n}’을 파는`);remember(c);const a=c.offers.length-n;if(!a&&err&&!done)throw err;return a?`가격 ${a}건을 더 찾았습니다.`:'새로 찾은 가격이 없습니다. 쇼핑몰 화면을 붙여넣으면 더 비교할 수 있습니다.'});
+const more=()=>busy(async set=>{const s=await S,c=cur,g=c.sel,n=c.offers.length;if(!s)return'이 화면에서는 자동 검색을 쓸 수 없습니다.';fnd=c;prog({n:2});
+  const{done,err}=await wide(s,c,[c.models[g]],g,set,`‘${c.models[g].n}’을 파는`);const win=remember(c);const a=c.offers.length-n;if(!a&&err&&!done)throw err;return a?{ok:`${win?'지금까지 찾은 가격 중 가장 쌉니다. ':''}가격 ${a}건을 더 찾았습니다.`,win}:'새로 찾은 가격이 없습니다. 쇼핑몰 화면을 붙여넣으면 더 비교할 수 있습니다.'});
 // 긴 캡처는 글자가 뭉개지지 않게 잘라서 보낸다
 async function slices(files,max){const out=[];for(const f of files){const b=await createImageBitmap(f),w=Math.min(b.width,1000),k=w/b.width,H=b.height*k,step=1200;for(let y=0;y<H&&out.length<max;y+=step-60){const c=document.createElement('canvas');c.width=w;c.height=Math.min(step,H-y);c.getContext('2d').drawImage(b,0,y/k,b.width,c.height/k,0,0,w,c.height);out.push(await new Promise(r=>c.toBlob(r,'image/jpeg',.88)));if(y+step>=H)break}}return out}
 const readScreen=(text,files)=>busy(async set=>{
@@ -402,45 +684,65 @@ ${RULE}
 JSON 하나만 답하세요: {"models":[{"name":"","code":"","spec":"","list":0}],"offers":[${OFFER}]}${text?`\n\n화면 내용:\n${text.slice(0,60000)}`:''}`,{signal:ctl.signal,cache:false,...(pics.length?{images:pics}:{})});
   const j=parse(r.text);c.models.push(...arr(j.models).map(model).filter(m=>m.n).slice(0,8));if(!c.models.length)c.models=[{n:c.q}];
   const a=absorb(c,j,[],1);if(!a){c.models.length=Math.max(k,1);return'새로 읽은 가격이 없습니다. 상품 이름과 가격이 보이는 화면인지 확인해 주세요.'}
-  cur=c;if(fresh||!rank(c.sel).ok.length)c.sel=best(c);remember(c);$('pt').value='';imgs=[];$('pf').value='';$('pn').textContent='';return`화면에서 가격 ${a}건을 읽어 비교에 넣었습니다.`;
+  cur=c;if(fresh||!rank(c.sel).ok.length)c.sel=best(c);remember(c);$('pt').value='';imgs=[];$('pf').value='';$('pn').textContent='';return{ok:`화면에서 가격 ${a}건을 읽어 비교에 넣었습니다.`};
 });
-$('f').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim();if(!q){say('찾을 상품 이름을 적어 주세요.');$('q').focus();return}go(q)};
+$('f').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim();if(!q){M.shake($('f'));M.shake($('q'));M.toast('찾을 상품 이름을 적어 주세요');$('q').focus();return}go(q)};
 const keep=()=>{put('pf.mine',mine);draw()};
 for(const [i,k] of [['ic','c'],['ik','k'],['im','m'],['if','f'],['abroad','a'],['used','u']])$(i).onchange=e=>{mine[k]=e.target.checked?1:0;keep()};
-$('chips').onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;const x=b.dataset.o;mine.own=mine.own.includes(x)?mine.own.filter(y=>y!==x):[...mine.own,x];keep();document.querySelector(`[data-o="${x}"]`)?.focus()};
+$('chips').onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;const x=b.dataset.o;mine.mode='own';mine.own=mine.own.includes(x)?mine.own.filter(y=>y!==x):[...mine.own,x];keep();document.querySelector(`[data-o="${x}"]`)?.focus()};
 $('stop').onclick=()=>ctl?.abort();
-$('add').onsubmit=e=>{e.preventDefault();const p=num($('ap').value),s=$('as').value.trim();if(!s||!p){say('쇼핑몰 이름과 가격을 적어 주세요.');return}
-  if(cur.demo)cur={...cur,demo:0};cur.offers=[...cur.offers,{g:cur.sel,v:2,kd:'new',s,p,h:num($('ah').value),t:'',u:'',c:'',n:num($('an').value)||cur.offers.find(o=>o.g===cur.sel)?.n||1,...(m=>size(m?.[1],m?.[2]))(/([\d.,]+)\s*(kg|mg|g|ml|cc|l|매|장|정|캡슐|롤|포|개)/i.exec($('az').value)),via:'',m:1,d:[num($('ac').value)&&{k:'coupon',n:'쿠폰',a:num($('ac').value)},num($('ak').value)&&{k:'card',n:$('akn').value.trim()||'카드',a:num($('ak').value)}].filter(Boolean)}];e.target.reset();save();draw();say(`${s} 가격을 추가했습니다.`)};
-$('of').onclick=e=>{const b=e.target.closest('[data-x]');if(b){cur.offers=cur.offers.filter((_,i)=>i!==+b.dataset.x);save();draw()}};
-$('rec').onclick=e=>{const d=e.target.closest('[data-d]'),r=e.target.closest('[data-r]');if(d){const[x]=rec.splice(+d.dataset.d,1);hist=hist.filter(y=>y.q!==x.q);if(cur.q===x.q)delete cur.ts;put('pf.hist',hist);save();draw()}else if(r&&!ctl){go(rec[r.dataset.r].q,1)}};
+$('add').onsubmit=e=>{e.preventDefault();const p=num($('ap').value),s=$('as').value.trim();if(!s||!p){M.shake($(s?'ap':'as'));M.toast('쇼핑몰 이름과 가격을 적어 주세요');return}
+  if(cur.demo)cur={...cur,demo:0};cur.offers=[...cur.offers,{g:cur.sel,v:2,kd:'new',s,p,h:num($('ah').value),t:'',u:'',c:'',n:num($('an').value)||cur.offers.find(o=>o.g===cur.sel)?.n||1,...(m=>size(m?.[1],m?.[2]))(/([\d.,]+)\s*(kg|mg|g|ml|cc|l|매|장|정|캡슐|롤|포|개)/i.exec($('az').value)),via:'',m:1,d:[num($('ac').value)&&{k:'coupon',n:'쿠폰',a:num($('ac').value)},num($('ak').value)&&{k:'card',n:$('akn').value.trim()||'카드',a:num($('ak').value)}].filter(Boolean)}];e.target.reset();K1.an='';save();draw();tell(`${s} 가격을 추가했습니다`)};
+$('add').addEventListener('invalid',e=>M.shake(e.target),true);
+$('bs').onclick=e=>{const b=e.target.closest('[data-b]');if(b){mine.c=mine.k=mine.m=+b.dataset.b;keep()}};
+$('ra').onchange=()=>{mine.mode='all';keep()};$('ro').onchange=()=>{mine.mode='own';keep();if(!mine.own.length&&!$('own').open)$('ms').click()};
+// 찜, 고정, 자주 쓰는 쇼핑몰
+document.addEventListener('click',e=>{const w=e.target.closest('[data-w]'),p=e.target.closest('[data-pin]'),l=e.target.closest('[data-lk]'),at=e.target.closest('[id]')?.id;
+  if(w){const q=w.dataset.w,on=!isWish(q),x=W.list.find(y=>flat(y.q)===flat(q)),n=at==='win'?now_():x?{q,s:q,p:nowW(x),u:'',at:news(W.price[x.id])[0]?.store||''}:{q,s:q};setWish(q,on,{...n,q});const b=$(at)?.querySelector(`[data-w="${CSS.escape(q)}"]`);b?.focus({preventScroll:true});M.pop(b,on)}
+  if(p){const r=rec.find(x=>x.q===p.dataset.pin);if(!r)return;r.pin=r.pin?0:1;save();draw();M.pop(refocus(at,`[data-pin="${CSS.escape(r.q)}"]`),!!r.pin);M.toast(r.pin?'최근 찾은 상품 맨 위에 고정했습니다':'고정을 풀었습니다',{ok:r.pin})}
+  if(l){const n=l.dataset.lk,on=!like.includes(n);like=on?[...like,n]:like.filter(x=>x!==n);put('pf.like',like);draw();M.pop(refocus('shops',`[data-lk="${CSS.escape(n)}"]`),on)}});
+M.twice($('win'),'.win',()=>{if(!rank(cur.sel).ok.length)return;const x=now_();if(isWish(x.q))M.toast('이미 찜한 상품입니다');else setWish(x.q,true,x)});
+for(const i of ['wsl','wl'])M.onStars($(i),(q,n)=>{want[flat(q)]=n;put('pf.want',want);if(i==='wsl'){drawW();setTimeout(draw,450)}else draw()});
+$('wsl').addEventListener('click',e=>{const b=e.target.closest('[data-ow]');if(!b||ctl)return;const x=wish.find(y=>y.k===b.dataset.ow),w=W.list.find(y=>flat(y.q)===x.k);if(w&&news(W.price[w.id]).length)return openW(w.id);go(x.s,1);const i=cur.models?.findIndex(m=>m.n===x.m);if(!ctl&&i>0){cur.sel=i;cur.pin=1;save();draw()}});
+M.onDrop(document,(id,v)=>{if(id==='os'){osort=v;draw()}else{wsort=v;drawW()}});
+M.onSlider(document,(id,v)=>{lim=v;draw()});M.onStep(document,(id,v)=>{$('an').value=v});
+M.onMulti(document,(id,on)=>{const N=[...new Set(cur.offers.filter(o=>o.g===cur.sel).map(o=>o.s))];cur.hide=[...(cur.hide||[]).filter(n=>!N.includes(n)),...N.filter(n=>!on.includes(n))];save();draw()});
+M.read($('rb'));addEventListener('resize',()=>{M.slide($('nv').firstElementChild,'[aria-pressed=true]','nv');M.slide($('bs'),'[aria-pressed=true]','bs')});
+M.pull($('mw'),()=>W.load?.(),{text:'가격을 다시 불러오는 중',when:()=>W.view==='w'});document.documentElement.style.overscrollBehaviorY='';
+$('of').onclick=e=>{const b=e.target.closest('[data-x]');if(b){const c=cur,i=+b.dataset.x,o=c.offers[i];c.offers=c.offers.filter(x=>x!==o);save();draw();M.snack(`${o.s} 가격을 지웠습니다`,()=>{c.offers.splice(i,0,o);save();draw()})}};
+$('rec').onclick=e=>{const d=e.target.closest('[data-d]'),r=e.target.closest('[data-r]');if(d){const i=+d.dataset.d,[x]=rec.splice(i,1),h0=hist,c=cur,ts=c.ts;hist=hist.filter(y=>y.q!==x.q);if(c.q===x.q)delete c.ts;put('pf.hist',hist);save();draw();M.snack(`‘${x.q}’ 기록을 지웠습니다`,()=>{if(!rec.some(y=>y.q===x.q))rec.splice(i,0,x);hist=[...hist,...h0.filter(y=>!hist.some(z=>flat(z.q)===flat(y.q)))].slice(0,12);if(ts&&c.q===x.q)c.ts=ts;put('pf.hist',hist);save();draw()})}else if(r&&!ctl){go(rec[r.dataset.r].q,1)}};
 $('tt').onclick=e=>{const b=e.target.closest('[data-g]');if(b){cur.sel=+b.dataset.g;cur.pin=1;save();draw();document.querySelector(`[data-g="${cur.sel}"]`)?.focus()}};
 $('sim').onclick=e=>{const b=e.target.closest('[data-s]');if(b&&!ctl){go(cur.sim[b.dataset.s].n)}};
 (async()=>{try{W.db=await window.claude?.use('db')}catch{}
   // Claude 밖(GitHub 주소)에서는 자동 갱신이 올려 둔 watch.json을 보기 전용으로 읽는다
-  if(!W.db){try{const x=await fetch('watch.json',{cache:'no-cache'});if(!x.ok)return;const j=await x.json();W.list=arr(j.watch).filter(w=>str(w?.q,80));W.price=j.prices||{};W.job=j.job||null;W.ro=W.ready=1;if(!W.touched&&cur.demo&&W.list.length&&!ctl)W.view='w';drawW()}catch{}return}
+  if(!W.db){const read=async()=>{const x=await fetch('watch.json',{cache:'no-cache'});if(!x.ok)throw 0;const j=await x.json();W.list=arr(j.watch).filter(w=>str(w?.q,80));W.price=j.prices||{};W.job=j.job||null;W.ro=W.ready=1};
+    W.load=async()=>{const a=W.job?.at;try{await read();drawW();M.toast(W.job?.at===a?'가장 최근 가격입니다':'새 가격으로 바꿨습니다',{ok:1})}catch{M.toast('가격을 불러오지 못했습니다. 잠시 뒤 다시 당겨 주세요')}};
+    try{await read();if(!W.touched&&cur.demo&&W.list.length&&!ctl)W.view='w';drawW()}catch{}return}
   drawW();draw();
   const late=setTimeout(()=>{if(!W.ready)V.wi='목록에 아직 연결하지 못했습니다. 연결되면 자동으로 나옵니다.'},1e4),bad=()=>{clearTimeout(late);W.ready=0;V.wi='<span class="warn">목록에 연결하지 못했습니다. 화면을 새로고침해 주세요.</span>'};
+  W.load=async()=>{try{const[a,b,c]=await Promise.all([W.db.collection('watch').get(),W.db.collection('prices').get(),W.db.doc('jobs/auto').get()]);const old=W.job?.at;W.list=a.docs.map(d=>({id:d.id,...d.data()})).filter(w=>str(w.q,80)).sort((x,y)=>String(x.added).localeCompare(String(y.added)));W.price=Object.fromEntries(b.docs.map(d=>[d.id,d.data()]));W.job=c.exists?c.data():null;W.ready=1;drawW();M.toast(W.job?.at===old?'가장 최근 가격입니다':'새 가격으로 바꿨습니다',{ok:1})}catch{M.toast('가격을 불러오지 못했습니다. 잠시 뒤 다시 당겨 주세요')}};
   W.db.collection('watch').onSnapshot(s=>{W.list=s.docs.map(d=>({id:d.id,...d.data()})).filter(w=>str(w.q,80)).sort((a,b)=>String(a.added).localeCompare(String(b.added)));if(!s.metadata.fromCache){W.ready=1;clearTimeout(late)}
     if(!W.touched&&cur.demo&&W.list.length&&!ctl){W.view='w'}drawW();if(!ctl)draw()},bad);
   W.db.collection('prices').onSnapshot(s=>{W.price=Object.fromEntries(s.docs.map(d=>[d.id,d.data()]));drawW()},bad);
   W.db.doc('jobs/auto').onSnapshot(s=>{W.job=s.exists?s.data():null;drawW()},()=>{});})();
 $('nv').onclick=e=>{const b=e.target.closest('[data-v]');if(b)view(b.dataset.v)};
-$('wc').onclick=e=>{const b=e.target.closest('[data-wc]');if(!b)return;W.cat=b.dataset.wc;W.rm='';drawW();document.querySelector(`[data-wc="${CSS.escape(W.cat)}"]`)?.focus()};
-$('wf').onsubmit=async e=>{e.preventDefault();const q=str($('wq').value.trim(),80);if(!q){say('지켜볼 상품 이름을 적어 주세요.');return}if(await addW({q,spec:'',code:'',list:0,cat:'기타'}))$('wq').value=''};
-$('wt').onclick=async()=>{const {q,spec,code,list}=wname(),P=packW();$('wt').disabled=true;await addW({q,spec,code,list,cat:cur.cat||'기타'},P);draw()};
-$('wl').onclick=async e=>{const o=e.target.closest('[data-wo]'),x=e.target.closest('[data-wr]');if(o)return openW(o.dataset.wo);if(!x)return;const id=x.dataset.wr;if(W.rm!==id){W.rm=id;drawW();document.querySelector(`[data-wr="${id}"]`)?.focus();return}
-  W.rm='';try{await W.db.doc('watch/'+id).delete();await W.db.doc('prices/'+id).delete();say('지켜보는 상품에서 뺐습니다.')}catch(e){failW(e)}};
+$('wc').onclick=e=>{const b=e.target.closest('[data-wc]');if(!b)return;W.cat=b.dataset.wc;drawW();document.querySelector(`[data-wc="${CSS.escape(W.cat)}"]`)?.focus()};
+$('wf').onsubmit=async e=>{e.preventDefault();const q=str($('wq').value.trim(),80);if(!q){M.shake($('wq'));M.toast('지켜볼 상품 이름을 적어 주세요');$('wq').focus();return}const b=$('wf').querySelector('button');M.busy(b,1,'추가하는 중');if(await addW({q,spec:'',code:'',list:0,cat:'기타'}))$('wq').value='';M.busy(b,0)};
+$('wt').onclick=async()=>{const {q,spec,code,list}=wname(),P=packW();M.busy($('wt'),1,'저장하는 중');await addW({q,spec,code,list,cat:cur.cat||'기타'},P);M.busy($('wt'),0);draw()};
+$('wl').onclick=async e=>{const o=e.target.closest('[data-wo]'),x=e.target.closest('[data-wr]');if(o)return openW(o.dataset.wo);if(!x)return;const id=x.dataset.wr,w=W.list.find(y=>y.id===id);W.gone.add(id);drawW();
+  // 되돌리기 시간이 지난 뒤에 저장소에서 지운다
+  M.snack(`‘${w?.q||''}’ 가격과 기록을 지웁니다`,()=>{W.gone.delete(id);drawW()},async()=>{try{await W.db.doc('watch/'+id).delete();await W.db.doc('prices/'+id).delete()}catch(e){W.gone.delete(id);drawW();failW(e)}})};
 $('wl').addEventListener('toggle',e=>{const d=e.target.closest?.('[data-h]');if(d)W.open=d.open?d.dataset.h:W.open===d.dataset.h?'':W.open},true);
 $('more').onclick=more;$('re').onclick=()=>{$('q').value=cur.q;scrollTo(0,0);find(cur.q)};
-$('sf').onclick=()=>busy(async set=>{const s=await S,c=cur;if(!s)return'이 화면에서는 자동 검색을 쓸 수 없습니다.';set('연관 상품을 찾고 있습니다.');const p=related(s,c);draw();const err=await p,n=relOf(c).length;if(!n&&err)return oops(err)||'연관 상품을 찾지 못했습니다. 잠시 뒤 다시 시도해 주세요.';return n?`연관 상품 ${n}개를 찾았습니다.`:'연관성 높은 상품을 찾지 못했습니다.'});
+$('sf').onclick=()=>busy(async set=>{const s=await S,c=cur;if(!s)return'이 화면에서는 자동 검색을 쓸 수 없습니다.';set('연관 상품을 찾고 있습니다.');const p=related(s,c);draw();const err=await p,n=relOf(c).length;if(!n&&err)return oops(err)||'연관 상품을 찾지 못했습니다. 잠시 뒤 다시 시도해 주세요.';return n?{ok:`연관 상품 ${n}개를 찾았습니다.`}:'연관성 높은 상품을 찾지 못했습니다.'});
 const pick=f=>{imgs=[...imgs,...f].slice(0,caps?.images?.maxCount||1);$('pn').textContent=imgs.length?`이미지 ${imgs.length}장`:''};
 $('pf').onchange=e=>{imgs=[];pick([...e.target.files])};
 $('pt').onpaste=e=>{const f=[...e.clipboardData?.files||[]].filter(x=>x.type.startsWith('image/'));if(f.length&&caps?.images){e.preventDefault();pick(f)}};
-$('pa').onsubmit=e=>{e.preventDefault();const t=$('pt').value.trim();if(!t&&!imgs.length){say('쇼핑몰 화면을 붙여넣거나 이미지를 골라 주세요.');return}readScreen(t,imgs)};
+$('pa').onsubmit=e=>{e.preventDefault();const t=$('pt').value.trim();if(!t&&!imgs.length){M.shake($('pt'));M.toast('쇼핑몰 화면을 붙여넣거나 이미지를 골라 주세요');return}readScreen(t,imgs)};
 const F=['q','pt','as','ap','ah','an','az','ac','ak','akn'],h=window.claude?.hot,snap=()=>({v:F.map(i=>$(i).value)});
 addEventListener('input',()=>h?.snapshot?.(snap));
 h?.ready?.(d=>{if(d?.v){F.forEach((i,n)=>$(i).value=d.v[n]||'');}});
-$('own').open=matchMedia('(min-width:981px)').matches;
+if(matchMedia('(min-width:981px)').matches){$('own').open=true;$('own').classList.add('up')}
 if(!cur.demo)$('q').value=cur.q;
 $('ps').hidden=true;draw();
 }</script></body></html>
